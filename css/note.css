@@ -1,0 +1,23 @@
+/* 冒号容器块：::: tip / warning / danger 与 ::: details（由 scripts/container.js 输出） */
+.note { margin: 0 0 1.2em; padding: .7em 1em; border-radius: 4px; border-left: 4px solid #999; background: #f7f9fb; }
+.note-title { margin: 0 0 .3em; font-weight: 650; font-size: .92rem; letter-spacing: .02em; }
+.note > :last-child { margin-bottom: 0; }
+.note-tip { border-color: #2b6cb0; background: #eef4fb; }
+.note-tip .note-title { color: #2b6cb0; }
+.note-warn { border-color: #d69e2e; background: #fdf8e9; }
+.note-warn .note-title { color: #b7791f; }
+.note-danger { border-color: #c53030; background: #fdeeee; }
+.note-danger .note-title { color: #c53030; }
+.note-details { margin: 0 0 1.2em; border: 1px solid #e5e5e5; border-radius: 4px; background: #fafafa; }
+.note-details > summary { cursor: pointer; padding: .6em 1em; font-weight: 600; color: #333; list-style: none; }
+.note-details > summary::before { content: \"▸ \"; color: #777; }
+.note-details[open] > summary::before { content: \"▾ \"; }
+.note-details > summary::-webkit-details-marker { display: none; }
+.note-details-body { padding: 0 1em .8em; }
+.note-details-body > :first-child { margin-top: 0; }
+.note-details-body > :last-child { margin-bottom: 0; }
+
+/* 定义列表（markdown-it-deflist 输出） */
+dl { margin: 0 0 1.2em; }
+dt { font-weight: 650; }
+dd { margin: 0 0 .5em 1.5em; }
