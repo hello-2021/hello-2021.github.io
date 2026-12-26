@@ -1,21 +1,27 @@
-<!DOCTYPE html><html lang="en"><head><meta http-equiv="content-type" content="text/html; charset=utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport"><meta content="yes" name="apple-mobile-web-app-capable"><meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"><meta content="telephone=no" name="format-detection"><meta name="description" content=""><title>计算思维与人工智能基础笔记 | MemSite</title><link rel="stylesheet" type="text/css" href="/css/style.css?v=1.0.0"><link rel="stylesheet" type="text/css" href="https://unpkg.com/normalize.css"><link rel="stylesheet" type="text/css" href="https://unpkg.com/purecss/build/pure-min.css"><link rel="stylesheet" type="text/css" href="https://unpkg.com/purecss/build/grids-responsive-min.css"><link rel="stylesheet" href="https://unpkg.com/font-awesome@4.7.0/css/font-awesome.min.css"><script type="text/javascript" src="https://unpkg.com/jquery/dist/jquery.min.js"></script><link rel="icon" mask="" sizes="any" href="/favicon.ico"><link rel="Shortcut Icon" type="image/x-icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="apple-touch-icon-precomposed" href="/apple-touch-icon.png"><script type="text/javascript" src="https://unpkg.com/clipboard/dist/clipboard.min.js"></script><script type="text/javascript" src="https://unpkg.com/toastr/build/toastr.min.js"></script><link rel="stylesheet" href="https://unpkg.com/toastr/build/toastr.min.css"><link rel="stylesheet" href="/css/katex/katex.min.css"><link rel="stylesheet" href="/css/note.css"><meta name="generator" content="Hexo 7.2.0"></head><body><div class="body_container"><div id="header"><div class="site-name"><h1 class="hidden">计算思维与人工智能基础笔记</h1><a id="logo" href="/.">MemSite</a><p class="description"></p></div><div id="nav-menu"><a class="current" href="/."><i class="fa fa-home"> Home</i></a><a href="/archives/"><i class="fa fa-archive"> Archive</i></a><a href="/about/"><i class="fa fa-user"> About</i></a><a href="/atom.xml"><i class="fa fa-rss"> RSS</i></a></div></div><div class="pure-g" id="layout"><div class="pure-u-1 pure-u-md-3-4"><div class="content_container"><div class="post"><h1 class="post-title">计算思维与人工智能基础笔记</h1><div class="post-meta">2026-11-30<span> | </span><span class="category"><a href="/categories/%E7%AC%94%E8%AE%B0/">笔记</a></span><script src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" async></script><span id="busuanzi_container_page_pv"> | <span id="busuanzi_value_page_pv"></span><span> Hits</span></span></div><div class="clear"><div class="toc-article" id="toc"><div class="toc-title">Contents</div><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%89%8D%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%95%B4%E7%90%86%E8%BF%9B%E5%BA%A6"><span class="toc-number">2.</span> <span class="toc-text">整理进度</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%80%E7%AB%A0-%E8%AE%A1%E7%AE%97%E6%80%9D%E7%BB%B4%E5%9F%BA%E7%A1%80"><span class="toc-number">3.</span> <span class="toc-text">第一章 计算思维基础</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%9A%84%E5%8F%91%E5%B1%95%EF%BC%9A"><span class="toc-number">3.1.</span> <span class="toc-text">计算机的发展：</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%9A%84%E7%89%B9%E7%82%B9"><span class="toc-number">3.2.</span> <span class="toc-text">计算机的特点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%9A%84%E5%88%86%E7%B1%BB"><span class="toc-number">3.3.</span> <span class="toc-text">计算机的分类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%9A%84%E5%BA%94%E7%94%A8"><span class="toc-number">3.4.</span> <span class="toc-text">计算机的应用</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%80%9D%E7%BB%B4"><span class="toc-number">3.4.1.</span> <span class="toc-text">计算思维</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8E%E7%BC%96%E7%A0%81"><span class="toc-number">4.</span> <span class="toc-text">第二章 二进制与编码</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AA%E4%BA%BA%E8%AE%A1%E7%AE%97%E7%8E%AF%E5%A2%83"><span class="toc-number">5.</span> <span class="toc-text">第三章 个人计算环境</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E7%9A%84%E7%BB%84%E6%88%90"><span class="toc-number">5.1.</span> <span class="toc-text">计算机系统的组成</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%80%BB%E8%BE%91%E7%BB%84%E6%88%90"><span class="toc-number">5.1.1.</span> <span class="toc-text">逻辑组成</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9B%BE%E7%81%B5%E6%9C%BA%EF%BC%88%E5%9B%BE%E7%81%B5%E8%AE%A1%E7%AE%97%E3%80%81%E5%9B%BE%E7%81%B5%E8%AE%A1%E7%AE%97%E6%9C%BA%EF%BC%89"><span class="toc-number">5.1.2.</span> <span class="toc-text">图灵机（图灵计算、图灵计算机）</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BE%AE%E5%9E%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E7%9A%84%E7%BB%84%E6%88%90"><span class="toc-number">5.2.</span> <span class="toc-text">微型计算机系统的组成</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%BB%E8%A6%81%E6%80%A7%E8%83%BD%E5%8F%82%E6%95%B0"><span class="toc-number">5.2.1.</span> <span class="toc-text">主要性能参数</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%BB%E6%9C%BA%E7%B3%BB%E7%BB%9F"><span class="toc-number">5.2.2.</span> <span class="toc-text">主机系统</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E4%B8%AD%E5%A4%AE%E5%A4%84%E7%90%86%E5%99%A8%EF%BC%88CPU%EF%BC%89"><span class="toc-number">5.2.2.1.</span> <span class="toc-text">中央处理器（CPU）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E4%B8%BB%E6%9D%BF"><span class="toc-number">5.2.2.2.</span> <span class="toc-text">主板</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%86%85%E5%AD%98%E5%82%A8%E5%99%A8"><span class="toc-number">5.2.2.3.</span> <span class="toc-text">内存储器</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#I-O%E6%93%8D%E4%BD%9C%E3%80%81I-O%E6%8E%A7%E5%88%B6%E5%99%A8%E3%80%81I-O%E6%80%BB%E7%BA%BF%E3%80%81I-O%E6%8E%A5%E5%8F%A3"><span class="toc-number">5.2.2.4.</span> <span class="toc-text">I&#x2F;O操作、I&#x2F;O控制器、I&#x2F;O总线、I&#x2F;O接口</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%A4%96%E9%83%A8%E8%AE%BE%E5%A4%87"><span class="toc-number">5.2.3.</span> <span class="toc-text">外部设备</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%A4%96%E5%AD%98%E5%82%A8%E5%99%A8%EF%BC%88%E5%A4%96%E5%AD%98%EF%BC%89"><span class="toc-number">5.2.3.1.</span> <span class="toc-text">外存储器（外存）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E8%AE%BE%E5%A4%87"><span class="toc-number">5.2.3.2.</span> <span class="toc-text">输入输出设备</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%BD%AF%E4%BB%B6"><span class="toc-number">5.2.4.</span> <span class="toc-text">计算机软件</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%BD%AF%E4%BB%B6"><span class="toc-number">5.2.4.1.</span> <span class="toc-text">软件</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F"><span class="toc-number">5.2.4.2.</span> <span class="toc-text">操作系统</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%85%B8%E5%9E%8B%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F"><span class="toc-number">5.2.4.3.</span> <span class="toc-text">典型操作系统</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E6%9C%AC%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86"><span class="toc-number">5.2.5.</span> <span class="toc-text">计算机基本工作原理</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%8C%87%E4%BB%A4%E7%9A%84%E6%89%A7%E8%A1%8C"><span class="toc-number">5.2.5.1.</span> <span class="toc-text">指令的执行</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%B5%81%E6%B0%B4%E7%BA%BF%E6%8A%80%E6%9C%AF"><span class="toc-number">5.2.5.2.</span> <span class="toc-text">流水线技术</span></a></li></ol></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E5%9B%9B%E7%AB%A0-%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97%E7%8E%AF%E5%A2%83"><span class="toc-number">6.</span> <span class="toc-text">第四章 分布式计算环境</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%B1%80%E5%9F%9F%E7%BD%91%E3%80%81%E4%BA%92%E8%81%94%E7%BD%91%E3%80%81%E7%89%A9%E8%81%94%E7%BD%91"><span class="toc-number">6.1.</span> <span class="toc-text">局域网、互联网、物联网</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%B1%80%E5%9F%9F%E7%BD%91"><span class="toc-number">6.1.1.</span> <span class="toc-text">局域网</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%B1%80%E5%9F%9F%E7%BD%91%E7%A1%AC%E4%BB%B6"><span class="toc-number">6.1.1.1.</span> <span class="toc-text">局域网硬件</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%B1%80%E5%9F%9F%E7%BD%91%E8%BD%AF%E4%BB%B6"><span class="toc-number">6.1.1.2.</span> <span class="toc-text">局域网软件</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%BA%92%E8%81%94%E7%BD%91"><span class="toc-number">6.1.2.</span> <span class="toc-text">互联网</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#IP%E5%9C%B0%E5%9D%80"><span class="toc-number">6.1.2.1.</span> <span class="toc-text">IP地址</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%AD%90%E7%BD%91%E6%8E%A9%E7%A0%81"><span class="toc-number">6.1.2.2.</span> <span class="toc-text">子网掩码</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%9F%9F%E5%90%8D%E7%B3%BB%E7%BB%9F"><span class="toc-number">6.1.2.3.</span> <span class="toc-text">域名系统</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%9F%BA%E6%9C%AC%E6%9C%8D%E5%8A%A1"><span class="toc-number">6.1.2.4.</span> <span class="toc-text">基本服务</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%89%A9%E8%81%94%E7%BD%91"><span class="toc-number">6.1.3.</span> <span class="toc-text">物联网</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%85%B3%E9%94%AE%E6%8A%80%E6%9C%AF"><span class="toc-number">6.1.3.1.</span> <span class="toc-text">关键技术</span></a></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%A4%A7%E6%95%B0%E6%8D%AE"><span class="toc-number">6.2.</span> <span class="toc-text">大数据</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%91%E8%AE%A1%E7%AE%97"><span class="toc-number">6.3.</span> <span class="toc-text">云计算</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%BA%94%E7%AB%A0"><span class="toc-number">7.</span> <span class="toc-text">第五章</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AE%97%E6%B3%95"><span class="toc-number">7.1.</span> <span class="toc-text">算法</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%89%B9%E6%80%A7%EF%BC%885%E4%B8%AA%EF%BC%89"><span class="toc-number">7.1.1.</span> <span class="toc-text">特性（5个）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%A1%A1%E9%87%8F%E6%95%88%E7%8E%87%E7%9A%84%E5%B0%BA%E5%BA%A6"><span class="toc-number">7.1.2.</span> <span class="toc-text">衡量效率的尺度</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%AE%97%E6%B3%95%E6%8F%8F%E8%BF%B0%E7%9A%84%E6%96%B9%E5%BC%8F"><span class="toc-number">7.1.3.</span> <span class="toc-text">算法描述的方式</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84"><span class="toc-number">7.1.4.</span> <span class="toc-text">数据结构</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#RAPTOR%E8%AF%AD%E6%B3%95"><span class="toc-number">7.1.5.</span> <span class="toc-text">RAPTOR语法</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E7%AC%A6%E5%8F%B7"><span class="toc-number">7.1.5.1.</span> <span class="toc-text">符号</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%8F%98%E9%87%8F"><span class="toc-number">7.1.5.2.</span> <span class="toc-text">变量</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%BF%90%E7%AE%97%E7%AC%A6"><span class="toc-number">7.1.5.3.</span> <span class="toc-text">运算符</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9F%BA%E6%9C%AC%E7%AE%97%E6%B3%95"><span class="toc-number">7.1.6.</span> <span class="toc-text">基本算法</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%9E%9A%E4%B8%BE%E6%B3%95"><span class="toc-number">7.1.6.1.</span> <span class="toc-text">枚举法</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E9%80%92%E6%8E%A8%E6%B3%95"><span class="toc-number">7.1.6.2.</span> <span class="toc-text">递推法</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E9%80%92%E5%BD%92%E6%B3%95"><span class="toc-number">7.1.6.3.</span> <span class="toc-text">递归法</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%94%B9%E5%8F%98%E4%B8%96%E7%95%8C%E7%9A%84%E7%AE%97%E6%B3%95%E5%BA%94%E7%94%A8"><span class="toc-number">7.1.7.</span> <span class="toc-text">改变世界的算法应用</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E5%85%AD%E7%AB%A0-%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8"><span class="toc-number">8.</span> <span class="toc-text">第六章 网络空间安全</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%89%A9%E7%90%86%E5%AE%89%E5%85%A8"><span class="toc-number">8.1.</span> <span class="toc-text">物理安全</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BD%91%E7%BB%9C%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8"><span class="toc-number">8.2.</span> <span class="toc-text">网络信息安全</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%81%B6%E6%84%8F%E4%BB%A3%E7%A0%81%E5%8F%8A%E9%98%B2%E6%8A%A4"><span class="toc-number">8.3.</span> <span class="toc-text">恶意代码及防护</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%97%85%E6%AF%92%E7%89%B9%E5%BE%81"><span class="toc-number">8.3.1.</span> <span class="toc-text">计算机病毒特征</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%89%B9%E6%B4%9B%E4%BC%8A-%E6%9C%A8%E9%A9%AC%E5%92%8C%E7%BD%91%E9%A1%B5%E6%9C%A8%E9%A9%AC"><span class="toc-number">8.3.2.</span> <span class="toc-text">(特洛伊)木马和网页木马</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%83%B5%E5%B0%B8%E7%BD%91%E7%BB%9C%E5%92%8C%E5%90%8E%E9%97%A8"><span class="toc-number">8.3.3.</span> <span class="toc-text">僵尸网络和后门</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%83%E7%AB%A0-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80"><span class="toc-number">9.</span> <span class="toc-text">第七章 人工智能基础</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%8A%A0%E5%BE%B7%E7%BA%B3%E8%AE%A4%E4%B8%BA%E7%9A%848%E7%A7%8D%E6%99%BA%E8%83%BD%EF%BC%9A"><span class="toc-number">9.0.0.1.</span> <span class="toc-text">加德纳认为的8种智能：</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%B5%B7%E6%BA%90%E5%92%8C%E5%8F%91%E5%B1%95%E6%88%91%E6%83%B3%E8%B7%B3%E8%BF%87"><span class="toc-number">9.0.1.</span> <span class="toc-text">起源和发展我想跳过</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95"><span class="toc-number">9.0.2.</span> <span class="toc-text">研究方法</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E7%AC%A6%E5%8F%B7%E4%B8%BB%E4%B9%89"><span class="toc-number">9.0.2.1.</span> <span class="toc-text">符号主义</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%BF%9E%E6%8E%A5%E4%B8%BB%E4%B9%89"><span class="toc-number">9.0.2.2.</span> <span class="toc-text">连接主义</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%A1%8C%E4%B8%BA%E4%B8%BB%E4%B9%89"><span class="toc-number">9.0.2.3.</span> <span class="toc-text">行为主义</span></a></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%BA%94%E7%94%A8"><span class="toc-number">9.1.</span> <span class="toc-text">人工智能应用</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E5%85%AB%E7%AB%A0-%E6%90%9C%E7%B4%A2%E4%B8%8E%E5%8D%9A%E5%BC%88"><span class="toc-number">10.</span> <span class="toc-text">第八章 搜索与博弈</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%AC%E7%AB%A0%E9%9C%80%E8%A6%81%E6%8E%8C%E6%8F%A1%E7%9A%84%E4%BE%8B%E5%AD%90"><span class="toc-number">10.1.</span> <span class="toc-text">本章需要掌握的例子</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%90%9C%E7%B4%A2%E6%96%B9%E6%B3%95"><span class="toc-number">10.2.</span> <span class="toc-text">搜索方法</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%9B%B2%E7%9B%AE%E6%90%9C%E7%B4%A2"><span class="toc-number">10.2.1.</span> <span class="toc-text">盲目搜索</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2%EF%BC%88dfs%EF%BC%89"><span class="toc-number">10.2.1.1.</span> <span class="toc-text">深度优先搜索（dfs）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%AE%BD%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2%EF%BC%88bfs%EF%BC%89"><span class="toc-number">10.2.1.2.</span> <span class="toc-text">宽度优先搜索（bfs）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%9C%89%E7%95%8C%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2-%E8%BF%AD%E4%BB%A3%E5%8A%A0%E6%B7%B1%E6%90%9C%E7%B4%A2"><span class="toc-number">10.2.1.3.</span> <span class="toc-text">有界深度优先搜索&amp;迭代加深搜索</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%90%AF%E5%8F%91%E5%BC%8F%E6%90%9C%E7%B4%A2"><span class="toc-number">10.2.2.</span> <span class="toc-text">启发式搜索</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%AF%84%E4%BB%B7%E5%87%BD%E6%95%B0"><span class="toc-number">10.2.2.1.</span> <span class="toc-text">评价函数</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%8D%9A%E5%BC%88"><span class="toc-number">10.2.3.</span> <span class="toc-text">博弈</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%9E%81%E5%A4%A7%E6%9E%81%E5%B0%8F%E8%BF%87%E7%A8%8B"><span class="toc-number">10.2.3.1.</span> <span class="toc-text">极大极小过程</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%CE%B1-%CE%B2%E5%89%AA%E6%9E%9D"><span class="toc-number">10.2.3.2.</span> <span class="toc-text">α-β剪枝</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B%E6%A0%91%E6%90%9C%E7%B4%A2"><span class="toc-number">10.2.3.3.</span> <span class="toc-text">蒙特卡洛树搜索</span></a></li></ol></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B9%9D%E7%AB%A0-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0"><span class="toc-number">11.</span> <span class="toc-text">第九章 机器学习</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%88%86%E7%B1%BB"><span class="toc-number">11.1.</span> <span class="toc-text">机器学习的分类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%B8%B8%E7%94%A8%E7%AD%96%E7%95%A5"><span class="toc-number">11.2.</span> <span class="toc-text">机器学习的常用策略</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%B7%9D%E7%A6%BB%E5%87%BD%E6%95%B0"><span class="toc-number">11.2.1.</span> <span class="toc-text">距离函数</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%AC%A7%E6%B0%8F%E8%B7%9D%E7%A6%BB%EF%BC%88%E6%AC%A7%E5%87%A0%E9%87%8C%E5%BE%97%E5%BA%A6%E9%87%8F%EF%BC%89"><span class="toc-number">11.2.1.1.</span> <span class="toc-text">欧氏距离（欧几里得度量）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%9B%BC%E5%93%88%E9%A1%BF%E8%B7%9D%E7%A6%BB"><span class="toc-number">11.2.1.2.</span> <span class="toc-text">曼哈顿距离</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%88%87%E6%AF%94%E9%9B%AA%E5%A4%AB%E8%B7%9D%E7%A6%BB%EF%BC%88%E6%A3%8B%E7%9B%98%E5%BA%A6%E9%87%8F%EF%BC%89"><span class="toc-number">11.2.1.3.</span> <span class="toc-text">切比雪夫距离（棋盘度量）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%B5%B7%E6%98%8E%E8%B7%9D%E7%A6%BB"><span class="toc-number">11.2.1.4.</span> <span class="toc-text">海明距离</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%9B%B8%E4%BC%BC%E5%BA%A6%E5%BA%A6%E9%87%8F%E5%87%BD%E6%95%B0"><span class="toc-number">11.2.2.</span> <span class="toc-text">相似度度量函数</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#Jaccard%E7%9B%B8%E4%BC%BC%E5%87%BD%E6%95%B0%EF%BC%88%E9%9B%85%E5%8F%AF%E6%AF%94%E7%9B%B8%E4%BC%BC%E5%BA%A6%E7%B3%BB%E6%95%B0%EF%BC%89"><span class="toc-number">11.2.2.1.</span> <span class="toc-text">Jaccard相似函数（雅可比相似度系数）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E4%BD%99%E5%BC%A6%E7%9B%B8%E4%BC%BC%E5%BA%A6%EF%BC%88%E4%BD%99%E5%BC%A6%E7%9B%B8%E4%BC%BC%E6%80%A7%EF%BC%89"><span class="toc-number">11.2.2.2.</span> <span class="toc-text">余弦相似度（余弦相似性）</span></a></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%86%E7%B1%BB%E7%AE%97%E6%B3%95"><span class="toc-number">11.3.</span> <span class="toc-text">分类算法</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%86%B3%E7%AD%96%E6%A0%91%E7%AE%97%E6%B3%95"><span class="toc-number">11.3.1.</span> <span class="toc-text">决策树算法</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#ID3%E7%AE%97%E6%B3%95"><span class="toc-number">11.3.1.1.</span> <span class="toc-text">ID3算法</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#K%E8%BF%91%E9%82%BB%E7%AE%97%E6%B3%95-K-Nearest-Neighbor-KNN"><span class="toc-number">11.3.2.</span> <span class="toc-text">K近邻算法(K-Nearest Neighbor, KNN)</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%81%9A%E7%B1%BB%E7%AE%97%E6%B3%95"><span class="toc-number">11.4.</span> <span class="toc-text">聚类算法</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#K%E5%9D%87%E5%80%BC%E8%81%9A%E7%B1%BB%EF%BC%88K-means%EF%BC%89%E7%AE%97%E6%B3%95"><span class="toc-number">11.4.1.</span> <span class="toc-text">K均值聚类（K-means）算法</span></a></li></ol></li></ol></li></ol></div></div><div class="post-content"><h2 id="前言"><a class="headerlink" href="#前言"></a>前言</h2>
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="content-type" content="text/html; charset=utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport"><meta content="yes" name="apple-mobile-web-app-capable"><meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"><meta content="telephone=no" name="format-detection"><meta name="description" content=""><title>计算思维与人工智能基础笔记 | MemSite</title><link rel="stylesheet" type="text/css" href="/css/style.css?v=1.0.0"><link rel="stylesheet" type="text/css" href="https://unpkg.com/normalize.css"><link rel="stylesheet" type="text/css" href="https://unpkg.com/purecss/build/pure-min.css"><link rel="stylesheet" type="text/css" href="https://unpkg.com/purecss/build/grids-responsive-min.css"><link rel="stylesheet" href="https://unpkg.com/font-awesome@4.7.0/css/font-awesome.min.css"><script type="text/javascript" src="https://unpkg.com/jquery/dist/jquery.min.js"></script><link rel="icon" mask="" sizes="any" href="/favicon.ico"><link rel="Shortcut Icon" type="image/x-icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="apple-touch-icon-precomposed" href="/apple-touch-icon.png"><script type="text/javascript" src="https://unpkg.com/clipboard/dist/clipboard.min.js"></script><script type="text/javascript" src="https://unpkg.com/toastr/build/toastr.min.js"></script><link rel="stylesheet" href="https://unpkg.com/toastr/build/toastr.min.css"><link rel="stylesheet" href="/css/katex/katex.min.css"><link rel="stylesheet" href="/css/note.css"><meta name="generator" content="Hexo 7.2.0"></head><body><div class="body_container"><div id="header"><div class="site-name"><h1 class="hidden">计算思维与人工智能基础笔记</h1><a id="logo" href="/.">MemSite</a><p class="description"></p></div><div id="nav-menu"><a class="current" href="/."><i class="fa fa-home"> Home</i></a><a href="/archives/"><i class="fa fa-archive"> Archive</i></a><a href="/about/"><i class="fa fa-user"> About</i></a><a href="/atom.xml"><i class="fa fa-rss"> RSS</i></a></div></div><div class="pure-g" id="layout"><div class="pure-u-1 pure-u-md-3-4"><div class="content_container"><div class="post"><h1 class="post-title">计算思维与人工智能基础笔记</h1><div class="post-meta">2026-11-30<span> | </span><span class="category"><a href="/categories/%E7%AC%94%E8%AE%B0/">笔记</a></span><script src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" async></script><span id="busuanzi_container_page_pv"> | <span id="busuanzi_value_page_pv"></span><span> Hits</span></span></div><div class="clear"><div class="toc-article" id="toc"><div class="toc-title">Contents</div><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%89%8D%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%95%B4%E7%90%86%E8%BF%9B%E5%BA%A6"><span class="toc-number">2.</span> <span class="toc-text">整理进度</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%80%E7%AB%A0-%E8%AE%A1%E7%AE%97%E6%80%9D%E7%BB%B4%E5%9F%BA%E7%A1%80"><span class="toc-number">3.</span> <span class="toc-text">第一章 计算思维基础</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%9A%84%E5%8F%91%E5%B1%95%EF%BC%9A"><span class="toc-number">3.1.</span> <span class="toc-text">计算机的发展：</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%9A%84%E7%89%B9%E7%82%B9"><span class="toc-number">3.2.</span> <span class="toc-text">计算机的特点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%9A%84%E5%88%86%E7%B1%BB"><span class="toc-number">3.3.</span> <span class="toc-text">计算机的分类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%9A%84%E5%BA%94%E7%94%A8"><span class="toc-number">3.4.</span> <span class="toc-text">计算机的应用</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%80%9D%E7%BB%B4"><span class="toc-number">3.4.1.</span> <span class="toc-text">计算思维</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8E%E7%BC%96%E7%A0%81"><span class="toc-number">4.</span> <span class="toc-text">第二章 二进制与编码</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%95%B0%E5%80%BC%E5%9E%8B%E6%95%B0%E6%8D%AE%E7%9A%84%E8%A1%A8%E7%A4%BA%E5%92%8C%E5%A4%84%E7%90%86"><span class="toc-number">4.1.</span> <span class="toc-text">数值型数据的表示和处理</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%AE%9A%E7%82%B9%E6%95%B0%E8%A1%A8%E7%A4%BA"><span class="toc-number">4.1.1.</span> <span class="toc-text">定点数表示</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#1-%E6%97%A0%E7%AC%A6%E5%8F%B7%E6%95%B4%E6%95%B0"><span class="toc-number">4.1.1.1.</span> <span class="toc-text">1. 无符号整数</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#2-%E6%9C%89%E7%AC%A6%E5%8F%B7%E6%95%B4%E6%95%B0"><span class="toc-number">4.1.1.2.</span> <span class="toc-text">2. 有符号整数</span></a><ol class="toc-child"><li class="toc-item toc-level-6"><a class="toc-link" href="#%EF%BC%881%EF%BC%89%E5%8E%9F%E7%A0%81"><span class="toc-number">4.1.1.2.1.</span> <span class="toc-text">（1）原码</span></a></li><li class="toc-item toc-level-6"><a class="toc-link" href="#%EF%BC%882%EF%BC%89%E5%8F%8D%E7%A0%81"><span class="toc-number">4.1.1.2.2.</span> <span class="toc-text">（2）反码</span></a></li><li class="toc-item toc-level-6"><a class="toc-link" href="#%EF%BC%883%EF%BC%89%E8%A1%A5%E7%A0%81"><span class="toc-number">4.1.1.2.3.</span> <span class="toc-text">（3）补码</span></a></li><li class="toc-item toc-level-6"><a class="toc-link" href="#%E8%A1%A5%E7%A0%81%E5%8A%A0%E5%87%8F%E6%B3%95%E7%A4%BA%E4%BE%8B"><span class="toc-number">4.1.1.2.4.</span> <span class="toc-text">补码加减法示例</span></a></li></ol></li><li class="toc-item toc-level-5"><a class="toc-link" href="#3-%E5%90%84%E7%A7%8D%E6%95%B4%E6%95%B0%E8%A1%A8%E7%A4%BA%E6%B3%95%E7%9A%84%E6%AF%94%E8%BE%83"><span class="toc-number">4.1.1.3.</span> <span class="toc-text">3. 各种整数表示法的比较</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#4-%E5%AE%9A%E7%82%B9%E5%B0%8F%E6%95%B0"><span class="toc-number">4.1.1.4.</span> <span class="toc-text">4. 定点小数</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%B5%AE%E7%82%B9%E6%95%B0%E8%A1%A8%E7%A4%BA"><span class="toc-number">4.1.2.</span> <span class="toc-text">浮点数表示</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#1-%E6%B5%AE%E7%82%B9%E6%95%B0%E7%9A%84%E7%BB%84%E6%88%90"><span class="toc-number">4.1.2.1.</span> <span class="toc-text">1. 浮点数的组成</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#2-16-%E4%BD%8D%E6%B5%AE%E7%82%B9%E6%95%B0%E5%88%86%E9%85%8D%E7%A4%BA%E4%BE%8B"><span class="toc-number">4.1.2.2.</span> <span class="toc-text">2. 16 位浮点数分配示例</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%98%93%E6%B7%B7%E7%82%B9-%E8%80%83%E8%AF%95%E9%80%9F%E8%AE%B0"><span class="toc-number">4.1.3.</span> <span class="toc-text">易混点 &#x2F; 考试速记</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E5%AD%97%E7%9A%84%E8%A1%A8%E7%A4%BA%E5%92%8C%E5%A4%84%E7%90%86"><span class="toc-number">4.2.</span> <span class="toc-text">文字的表示和处理</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%A5%BF%E6%96%87%E5%AD%97%E7%AC%A6%E7%BC%96%E7%A0%81"><span class="toc-number">4.2.1.</span> <span class="toc-text">西文字符编码</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%AD%97%E7%AC%A6%E5%88%86%E7%B1%BB%EF%BC%88%E8%A1%A8-2-5-%E7%BB%93%E8%AE%BA%EF%BC%89"><span class="toc-number">4.2.1.1.</span> <span class="toc-text">字符分类（表 2-5 结论）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#ASCII-%E9%AB%98%E9%A2%91%E8%80%83%E7%82%B9%E9%80%9F%E6%9F%A5%EF%BC%88%E8%A1%A5%E5%85%85%E6%95%B4%E7%90%86%EF%BC%89"><span class="toc-number">4.2.1.2.</span> <span class="toc-text">ASCII 高频考点速查（补充整理）</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%B1%89%E5%AD%97%E7%BC%96%E7%A0%81"><span class="toc-number">4.2.2.</span> <span class="toc-text">汉字编码</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#1-GB-2312%E2%80%9480-%E6%B1%89%E5%AD%97%E7%BC%96%E7%A0%81"><span class="toc-number">4.2.2.1.</span> <span class="toc-text">1. GB 2312—80 汉字编码</span></a><ol class="toc-child"><li class="toc-item toc-level-6"><a class="toc-link" href="#%E5%9B%BD%E6%A0%87%E7%A0%81%E6%8D%A2%E7%AE%97"><span class="toc-number">4.2.2.1.1.</span> <span class="toc-text">国标码换算</span></a></li><li class="toc-item toc-level-6"><a class="toc-link" href="#%E6%9C%BA%E5%86%85%E7%A0%81%E6%8D%A2%E7%AE%97"><span class="toc-number">4.2.2.1.2.</span> <span class="toc-text">机内码换算</span></a></li></ol></li><li class="toc-item toc-level-5"><a class="toc-link" href="#2-GBK-%E6%B1%89%E5%AD%97%E5%86%85%E7%A0%81%E6%89%A9%E5%B1%95%E8%A7%84%E8%8C%83"><span class="toc-number">4.2.2.2.</span> <span class="toc-text">2. GBK 汉字内码扩展规范</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#3-UCS-Unicode-%E6%B1%89%E5%AD%97%E7%BC%96%E7%A0%81"><span class="toc-number">4.2.2.3.</span> <span class="toc-text">3. UCS&#x2F;Unicode 汉字编码</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%80%E8%A1%A8%E6%B5%81"><span class="toc-number">4.2.3.</span> <span class="toc-text">一表流</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%9F%B3%E9%A2%91%E7%9A%84%E8%A1%A8%E7%A4%BA%E5%92%8C%E5%A4%84%E7%90%86"><span class="toc-number">4.3.</span> <span class="toc-text">音频的表示和处理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9B%BE%E5%BD%A2%E5%9B%BE%E5%83%8F%E7%9A%84%E8%A1%A8%E7%A4%BA%E5%92%8C%E5%A4%84%E7%90%86"><span class="toc-number">4.4.</span> <span class="toc-text">图形图像的表示和处理</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AA%E4%BA%BA%E8%AE%A1%E7%AE%97%E7%8E%AF%E5%A2%83"><span class="toc-number">5.</span> <span class="toc-text">第三章 个人计算环境</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E7%9A%84%E7%BB%84%E6%88%90"><span class="toc-number">5.1.</span> <span class="toc-text">计算机系统的组成</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%80%BB%E8%BE%91%E7%BB%84%E6%88%90"><span class="toc-number">5.1.1.</span> <span class="toc-text">逻辑组成</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9B%BE%E7%81%B5%E6%9C%BA%EF%BC%88%E5%9B%BE%E7%81%B5%E8%AE%A1%E7%AE%97%E3%80%81%E5%9B%BE%E7%81%B5%E8%AE%A1%E7%AE%97%E6%9C%BA%EF%BC%89"><span class="toc-number">5.1.2.</span> <span class="toc-text">图灵机（图灵计算、图灵计算机）</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BE%AE%E5%9E%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E7%9A%84%E7%BB%84%E6%88%90"><span class="toc-number">5.2.</span> <span class="toc-text">微型计算机系统的组成</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%BB%E8%A6%81%E6%80%A7%E8%83%BD%E5%8F%82%E6%95%B0"><span class="toc-number">5.2.1.</span> <span class="toc-text">主要性能参数</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%BB%E6%9C%BA%E7%B3%BB%E7%BB%9F"><span class="toc-number">5.2.2.</span> <span class="toc-text">主机系统</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E4%B8%AD%E5%A4%AE%E5%A4%84%E7%90%86%E5%99%A8%EF%BC%88CPU%EF%BC%89"><span class="toc-number">5.2.2.1.</span> <span class="toc-text">中央处理器（CPU）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E4%B8%BB%E6%9D%BF"><span class="toc-number">5.2.2.2.</span> <span class="toc-text">主板</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%86%85%E5%AD%98%E5%82%A8%E5%99%A8"><span class="toc-number">5.2.2.3.</span> <span class="toc-text">内存储器</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#I-O%E6%93%8D%E4%BD%9C%E3%80%81I-O%E6%8E%A7%E5%88%B6%E5%99%A8%E3%80%81I-O%E6%80%BB%E7%BA%BF%E3%80%81I-O%E6%8E%A5%E5%8F%A3"><span class="toc-number">5.2.2.4.</span> <span class="toc-text">I&#x2F;O操作、I&#x2F;O控制器、I&#x2F;O总线、I&#x2F;O接口</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%A4%96%E9%83%A8%E8%AE%BE%E5%A4%87"><span class="toc-number">5.2.3.</span> <span class="toc-text">外部设备</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%A4%96%E5%AD%98%E5%82%A8%E5%99%A8%EF%BC%88%E5%A4%96%E5%AD%98%EF%BC%89"><span class="toc-number">5.2.3.1.</span> <span class="toc-text">外存储器（外存）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E8%AE%BE%E5%A4%87"><span class="toc-number">5.2.3.2.</span> <span class="toc-text">输入输出设备</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%BD%AF%E4%BB%B6"><span class="toc-number">5.2.4.</span> <span class="toc-text">计算机软件</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%BD%AF%E4%BB%B6"><span class="toc-number">5.2.4.1.</span> <span class="toc-text">软件</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F"><span class="toc-number">5.2.4.2.</span> <span class="toc-text">操作系统</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%85%B8%E5%9E%8B%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F"><span class="toc-number">5.2.4.3.</span> <span class="toc-text">典型操作系统</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E6%9C%AC%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86"><span class="toc-number">5.2.5.</span> <span class="toc-text">计算机基本工作原理</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%8C%87%E4%BB%A4%E7%9A%84%E6%89%A7%E8%A1%8C"><span class="toc-number">5.2.5.1.</span> <span class="toc-text">指令的执行</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%B5%81%E6%B0%B4%E7%BA%BF%E6%8A%80%E6%9C%AF"><span class="toc-number">5.2.5.2.</span> <span class="toc-text">流水线技术</span></a></li></ol></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E5%9B%9B%E7%AB%A0-%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97%E7%8E%AF%E5%A2%83"><span class="toc-number">6.</span> <span class="toc-text">第四章 分布式计算环境</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%B1%80%E5%9F%9F%E7%BD%91%E3%80%81%E4%BA%92%E8%81%94%E7%BD%91%E3%80%81%E7%89%A9%E8%81%94%E7%BD%91"><span class="toc-number">6.1.</span> <span class="toc-text">局域网、互联网、物联网</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%B1%80%E5%9F%9F%E7%BD%91"><span class="toc-number">6.1.1.</span> <span class="toc-text">局域网</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%B1%80%E5%9F%9F%E7%BD%91%E7%A1%AC%E4%BB%B6"><span class="toc-number">6.1.1.1.</span> <span class="toc-text">局域网硬件</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%B1%80%E5%9F%9F%E7%BD%91%E8%BD%AF%E4%BB%B6"><span class="toc-number">6.1.1.2.</span> <span class="toc-text">局域网软件</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%BA%92%E8%81%94%E7%BD%91"><span class="toc-number">6.1.2.</span> <span class="toc-text">互联网</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#IP%E5%9C%B0%E5%9D%80"><span class="toc-number">6.1.2.1.</span> <span class="toc-text">IP地址</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%AD%90%E7%BD%91%E6%8E%A9%E7%A0%81"><span class="toc-number">6.1.2.2.</span> <span class="toc-text">子网掩码</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%9F%9F%E5%90%8D%E7%B3%BB%E7%BB%9F"><span class="toc-number">6.1.2.3.</span> <span class="toc-text">域名系统</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%9F%BA%E6%9C%AC%E6%9C%8D%E5%8A%A1"><span class="toc-number">6.1.2.4.</span> <span class="toc-text">基本服务</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%89%A9%E8%81%94%E7%BD%91"><span class="toc-number">6.1.3.</span> <span class="toc-text">物联网</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%85%B3%E9%94%AE%E6%8A%80%E6%9C%AF"><span class="toc-number">6.1.3.1.</span> <span class="toc-text">关键技术</span></a></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%A4%A7%E6%95%B0%E6%8D%AE"><span class="toc-number">6.2.</span> <span class="toc-text">大数据</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%91%E8%AE%A1%E7%AE%97"><span class="toc-number">6.3.</span> <span class="toc-text">云计算</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%BA%94%E7%AB%A0"><span class="toc-number">7.</span> <span class="toc-text">第五章</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AE%97%E6%B3%95"><span class="toc-number">7.1.</span> <span class="toc-text">算法</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%89%B9%E6%80%A7%EF%BC%885%E4%B8%AA%EF%BC%89"><span class="toc-number">7.1.1.</span> <span class="toc-text">特性（5个）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%A1%A1%E9%87%8F%E6%95%88%E7%8E%87%E7%9A%84%E5%B0%BA%E5%BA%A6"><span class="toc-number">7.1.2.</span> <span class="toc-text">衡量效率的尺度</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%AE%97%E6%B3%95%E6%8F%8F%E8%BF%B0%E7%9A%84%E6%96%B9%E5%BC%8F"><span class="toc-number">7.1.3.</span> <span class="toc-text">算法描述的方式</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84"><span class="toc-number">7.1.4.</span> <span class="toc-text">数据结构</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#RAPTOR%E8%AF%AD%E6%B3%95"><span class="toc-number">7.1.5.</span> <span class="toc-text">RAPTOR语法</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E7%AC%A6%E5%8F%B7"><span class="toc-number">7.1.5.1.</span> <span class="toc-text">符号</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%8F%98%E9%87%8F"><span class="toc-number">7.1.5.2.</span> <span class="toc-text">变量</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%BF%90%E7%AE%97%E7%AC%A6"><span class="toc-number">7.1.5.3.</span> <span class="toc-text">运算符</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9F%BA%E6%9C%AC%E7%AE%97%E6%B3%95"><span class="toc-number">7.1.6.</span> <span class="toc-text">基本算法</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%9E%9A%E4%B8%BE%E6%B3%95"><span class="toc-number">7.1.6.1.</span> <span class="toc-text">枚举法</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E9%80%92%E6%8E%A8%E6%B3%95"><span class="toc-number">7.1.6.2.</span> <span class="toc-text">递推法</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E9%80%92%E5%BD%92%E6%B3%95"><span class="toc-number">7.1.6.3.</span> <span class="toc-text">递归法</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%94%B9%E5%8F%98%E4%B8%96%E7%95%8C%E7%9A%84%E7%AE%97%E6%B3%95%E5%BA%94%E7%94%A8"><span class="toc-number">7.1.7.</span> <span class="toc-text">改变世界的算法应用</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E5%85%AD%E7%AB%A0-%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8"><span class="toc-number">8.</span> <span class="toc-text">第六章 网络空间安全</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%89%A9%E7%90%86%E5%AE%89%E5%85%A8"><span class="toc-number">8.1.</span> <span class="toc-text">物理安全</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BD%91%E7%BB%9C%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8"><span class="toc-number">8.2.</span> <span class="toc-text">网络信息安全</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%81%B6%E6%84%8F%E4%BB%A3%E7%A0%81%E5%8F%8A%E9%98%B2%E6%8A%A4"><span class="toc-number">8.3.</span> <span class="toc-text">恶意代码及防护</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%97%85%E6%AF%92%E7%89%B9%E5%BE%81"><span class="toc-number">8.3.1.</span> <span class="toc-text">计算机病毒特征</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%89%B9%E6%B4%9B%E4%BC%8A-%E6%9C%A8%E9%A9%AC%E5%92%8C%E7%BD%91%E9%A1%B5%E6%9C%A8%E9%A9%AC"><span class="toc-number">8.3.2.</span> <span class="toc-text">(特洛伊)木马和网页木马</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%83%B5%E5%B0%B8%E7%BD%91%E7%BB%9C%E5%92%8C%E5%90%8E%E9%97%A8"><span class="toc-number">8.3.3.</span> <span class="toc-text">僵尸网络和后门</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%83%E7%AB%A0-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80"><span class="toc-number">9.</span> <span class="toc-text">第七章 人工智能基础</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%8A%A0%E5%BE%B7%E7%BA%B3%E8%AE%A4%E4%B8%BA%E7%9A%848%E7%A7%8D%E6%99%BA%E8%83%BD%EF%BC%9A"><span class="toc-number">9.0.0.1.</span> <span class="toc-text">加德纳认为的8种智能：</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%B5%B7%E6%BA%90%E5%92%8C%E5%8F%91%E5%B1%95%E6%88%91%E6%83%B3%E8%B7%B3%E8%BF%87"><span class="toc-number">9.0.1.</span> <span class="toc-text">起源和发展我想跳过</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95"><span class="toc-number">9.0.2.</span> <span class="toc-text">研究方法</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E7%AC%A6%E5%8F%B7%E4%B8%BB%E4%B9%89"><span class="toc-number">9.0.2.1.</span> <span class="toc-text">符号主义</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%BF%9E%E6%8E%A5%E4%B8%BB%E4%B9%89"><span class="toc-number">9.0.2.2.</span> <span class="toc-text">连接主义</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%A1%8C%E4%B8%BA%E4%B8%BB%E4%B9%89"><span class="toc-number">9.0.2.3.</span> <span class="toc-text">行为主义</span></a></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%BA%94%E7%94%A8"><span class="toc-number">9.1.</span> <span class="toc-text">人工智能应用</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E5%85%AB%E7%AB%A0-%E6%90%9C%E7%B4%A2%E4%B8%8E%E5%8D%9A%E5%BC%88"><span class="toc-number">10.</span> <span class="toc-text">第八章 搜索与博弈</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%AC%E7%AB%A0%E9%9C%80%E8%A6%81%E6%8E%8C%E6%8F%A1%E7%9A%84%E4%BE%8B%E5%AD%90"><span class="toc-number">10.1.</span> <span class="toc-text">本章需要掌握的例子</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%90%9C%E7%B4%A2%E6%96%B9%E6%B3%95"><span class="toc-number">10.2.</span> <span class="toc-text">搜索方法</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%9B%B2%E7%9B%AE%E6%90%9C%E7%B4%A2"><span class="toc-number">10.2.1.</span> <span class="toc-text">盲目搜索</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2%EF%BC%88dfs%EF%BC%89"><span class="toc-number">10.2.1.1.</span> <span class="toc-text">深度优先搜索（dfs）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%AE%BD%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2%EF%BC%88bfs%EF%BC%89"><span class="toc-number">10.2.1.2.</span> <span class="toc-text">宽度优先搜索（bfs）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%9C%89%E7%95%8C%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2-%E8%BF%AD%E4%BB%A3%E5%8A%A0%E6%B7%B1%E6%90%9C%E7%B4%A2"><span class="toc-number">10.2.1.3.</span> <span class="toc-text">有界深度优先搜索&amp;迭代加深搜索</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%90%AF%E5%8F%91%E5%BC%8F%E6%90%9C%E7%B4%A2"><span class="toc-number">10.2.2.</span> <span class="toc-text">启发式搜索</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%AF%84%E4%BB%B7%E5%87%BD%E6%95%B0"><span class="toc-number">10.2.2.1.</span> <span class="toc-text">评价函数</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%8D%9A%E5%BC%88"><span class="toc-number">10.2.3.</span> <span class="toc-text">博弈</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%9E%81%E5%A4%A7%E6%9E%81%E5%B0%8F%E8%BF%87%E7%A8%8B"><span class="toc-number">10.2.3.1.</span> <span class="toc-text">极大极小过程</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%CE%B1-%CE%B2%E5%89%AA%E6%9E%9D"><span class="toc-number">10.2.3.2.</span> <span class="toc-text">α-β剪枝</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B%E6%A0%91%E6%90%9C%E7%B4%A2"><span class="toc-number">10.2.3.3.</span> <span class="toc-text">蒙特卡洛树搜索</span></a></li></ol></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B9%9D%E7%AB%A0-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0"><span class="toc-number">11.</span> <span class="toc-text">第九章 机器学习</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%88%86%E7%B1%BB"><span class="toc-number">11.1.</span> <span class="toc-text">机器学习的分类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%B8%B8%E7%94%A8%E7%AD%96%E7%95%A5"><span class="toc-number">11.2.</span> <span class="toc-text">机器学习的常用策略</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%B7%9D%E7%A6%BB%E5%87%BD%E6%95%B0"><span class="toc-number">11.2.1.</span> <span class="toc-text">距离函数</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%AC%A7%E6%B0%8F%E8%B7%9D%E7%A6%BB%EF%BC%88%E6%AC%A7%E5%87%A0%E9%87%8C%E5%BE%97%E5%BA%A6%E9%87%8F%EF%BC%89"><span class="toc-number">11.2.1.1.</span> <span class="toc-text">欧氏距离（欧几里得度量）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%9B%BC%E5%93%88%E9%A1%BF%E8%B7%9D%E7%A6%BB"><span class="toc-number">11.2.1.2.</span> <span class="toc-text">曼哈顿距离</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%88%87%E6%AF%94%E9%9B%AA%E5%A4%AB%E8%B7%9D%E7%A6%BB%EF%BC%88%E6%A3%8B%E7%9B%98%E5%BA%A6%E9%87%8F%EF%BC%89"><span class="toc-number">11.2.1.3.</span> <span class="toc-text">切比雪夫距离（棋盘度量）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%B5%B7%E6%98%8E%E8%B7%9D%E7%A6%BB"><span class="toc-number">11.2.1.4.</span> <span class="toc-text">海明距离</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%9B%B8%E4%BC%BC%E5%BA%A6%E5%BA%A6%E9%87%8F%E5%87%BD%E6%95%B0"><span class="toc-number">11.2.2.</span> <span class="toc-text">相似度度量函数</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#Jaccard%E7%9B%B8%E4%BC%BC%E5%87%BD%E6%95%B0%EF%BC%88%E9%9B%85%E5%8F%AF%E6%AF%94%E7%9B%B8%E4%BC%BC%E5%BA%A6%E7%B3%BB%E6%95%B0%EF%BC%89"><span class="toc-number">11.2.2.1.</span> <span class="toc-text">Jaccard相似函数（雅可比相似度系数）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%E4%BD%99%E5%BC%A6%E7%9B%B8%E4%BC%BC%E5%BA%A6%EF%BC%88%E4%BD%99%E5%BC%A6%E7%9B%B8%E4%BC%BC%E6%80%A7%EF%BC%89"><span class="toc-number">11.2.2.2.</span> <span class="toc-text">余弦相似度（余弦相似性）</span></a></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%86%E7%B1%BB%E7%AE%97%E6%B3%95"><span class="toc-number">11.3.</span> <span class="toc-text">分类算法</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%86%B3%E7%AD%96%E6%A0%91%E7%AE%97%E6%B3%95"><span class="toc-number">11.3.1.</span> <span class="toc-text">决策树算法</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#ID3%E7%AE%97%E6%B3%95"><span class="toc-number">11.3.1.1.</span> <span class="toc-text">ID3算法</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#K%E8%BF%91%E9%82%BB%E7%AE%97%E6%B3%95-K-Nearest-Neighbor-KNN"><span class="toc-number">11.3.2.</span> <span class="toc-text">K近邻算法(K-Nearest Neighbor, KNN)</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%81%9A%E7%B1%BB%E7%AE%97%E6%B3%95"><span class="toc-number">11.4.</span> <span class="toc-text">聚类算法</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#K%E5%9D%87%E5%80%BC%E8%81%9A%E7%B1%BB%EF%BC%88K-means%EF%BC%89%E7%AE%97%E6%B3%95"><span class="toc-number">11.4.1.</span> <span class="toc-text">K均值聚类（K-means）算法</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0"><span class="toc-number">11.5.</span> <span class="toc-text">深度学习</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#1-%E5%8D%B7%E7%A7%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%EF%BC%88Convolutional-Neural-Network-CNN%EF%BC%89"><span class="toc-number">11.5.1.</span> <span class="toc-text">1. 卷积神经网络（Convolutional Neural Network, CNN）</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E7%BB%8F%E5%85%B8-CNN-%E6%BC%94%E8%BF%9B"><span class="toc-number">11.5.1.1.</span> <span class="toc-text">经典 CNN 演进</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-%E5%BE%AA%E7%8E%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%EF%BC%88Recurrent-Neural-Network-RNN%EF%BC%89"><span class="toc-number">11.5.2.</span> <span class="toc-text">2. 循环神经网络（Recurrent Neural Network, RNN）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#3-%E8%87%AA%E7%BC%96%E7%A0%81%E7%BD%91%E7%BB%9C%EF%BC%88Autoencoder-AE%EF%BC%89"><span class="toc-number">11.5.3.</span> <span class="toc-text">3. 自编码网络（Autoencoder, AE）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#4-%E7%94%9F%E6%88%90%E5%BC%8F%E5%AF%B9%E6%8A%97%E7%BD%91%E7%BB%9C%EF%BC%88Generative-Adversarial-Network-GAN%EF%BC%89"><span class="toc-number">11.5.4.</span> <span class="toc-text">4. 生成式对抗网络（Generative Adversarial Network, GAN）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#5-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%8F%91%E5%B1%95%E8%B6%8B%E5%8A%BF"><span class="toc-number">11.5.5.</span> <span class="toc-text">5. 深度学习的发展趋势</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#6-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%BA%94%E7%94%A8"><span class="toc-number">11.5.6.</span> <span class="toc-text">6. 深度学习的应用</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%80%83%E8%AF%95-%E5%A4%8D%E4%B9%A0%E9%80%9F%E8%AE%B0"><span class="toc-number">11.5.7.</span> <span class="toc-text">考试&#x2F;复习速记</span></a></li></ol></li></ol></li></ol></div></div><div class="post-content"><h2 id="前言"><a class="headerlink" href="#前言"></a>前言</h2>
 <p>本文结合《计算思维与人工智能基础》课本快速梳理知识点。
-[持续更新中]</p>
-<p>——12/24追加——
-真的太多了只能挑精华了
-以及，建议结合课本品尝，并且考前建议看题库和题库知识点总结</p>
+[已完结]</p>
+<br />
+——12/24追加——
+<p>真的太多了只能挑精华了</p>
+<p>以及，建议结合课本品尝，并且考前建议看题库和题库知识点总结</p>
+<br />
+——12/26追加——
+<p>完结撒花</p>
+<p>累似了，但是感觉知识左脑进右脑出了😭</p>
 <h2 id="整理进度"><a class="headerlink" href="#整理进度"></a>整理进度</h2>
 <ul>
 <li>[x] 第一章</li>
-<li>[ ] 第二章</li>
+<li>[x] 第二章</li>
 <li>[x] 第三章</li>
 <li>[x] 第四章</li>
 <li>[x] 第五章</li>
 <li>[x] 第六章</li>
 <li>[x] 第七章</li>
 <li>[x] 第八章</li>
-<li>[ ] 第九章</li>
+<li>[x] 第九章</li>
 </ul>
+<hr>
 <h2 id="第一章-计算思维基础"><a class="headerlink" href="#第一章-计算思维基础"></a>第一章 计算思维基础</h2>
 <dl>
 <dt>计算机（电脑）</dt>
@@ -202,10 +208,868 @@
 <dt>本质</dt>
 <dd><strong>抽象</strong>（Abstraction）和<strong>自动化</strong>（Automation）</dd>
 </dl>
+<hr>
 <h2 id="第二章-二进制与编码"><a class="headerlink" href="#第二章-二进制与编码"></a>第二章 二进制与编码</h2>
 <blockquote>
-<p>本章这里就不写计算方法了，只是堆概念，因为markdown把进制计算全写一遍我会累似的🙂</p>
+<p>本章这里就不写计算方法了，只是堆概念，<s>因为markdown把进制计算全写一遍我会累似的🙂</s></p>
+<p>大肥鱼重写了一遍😋</p>
 </blockquote>
+<p><strong>R进制</strong>：</p>
+<ul>
+<li><strong>基数</strong>是R，逢R进一</li>
+<li>一个R进制数(S_R)按位权展开：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>R</mi></msub><mo>=</mo><munder><munder><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>×</mo><msup><mi>R</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>+</mo><msub><mi>a</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>×</mo><msup><mi>R</mi><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow></msup><mo>+</mo><mi mathvariant="normal">.</mi><mi mathvariant="normal">.</mi><mi mathvariant="normal">.</mi><mo>+</mo><msub><mi>a</mi><mn>1</mn></msub><mo>×</mo><msup><mi>R</mi><mn>0</mn></msup></mrow><mo stretchy="true">⏟</mo></munder><mtext>整数部分，即小数点左边的部分</mtext></munder><mo>+</mo><munder><munder><mrow><msub><mi>a</mi><mrow><mo>−</mo><mn>1</mn></mrow></msub><mo>×</mo><msup><mi>R</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>+</mo><mi mathvariant="normal">.</mi><mi mathvariant="normal">.</mi><mi mathvariant="normal">.</mi><mo>+</mo><msub><mi>a</mi><mrow><mo>−</mo><mi>m</mi></mrow></msub><mo>×</mo><msup><mi>R</mi><mrow><mo>−</mo><mi>m</mi></mrow></msup></mrow><mo stretchy="true">⏟</mo></munder><mtext>小数部分，即小数点右边的部分</mtext></munder></mrow><annotation encoding="application/x-tex">S_R = \underbrace{a_n × R^{n-1} + a_{n-1} × R^{n-2} + ... + a_1 × R^0}_{整数部分，即小数点左边的部分} + \underbrace{a_{-1} × R^{-1} + ... + a_{-m} × R^{-m}}_{小数部分，即小数点右边的部分}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.00773em;">R</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.3988em;vertical-align:-1.5347em;"></span><span class="mord munder"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-1.4653em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord cjk_fallback mtight">整数部分，即小数点左边的部分</span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord munder"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span class="svg-align" style="top:-2.1437em;"><span class="pstrut" style="height:3em;"></span><span class="stretchy" style="height:0.548em;min-width:1.6em;"><span class="brace-left" style="height:0.548em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="0.548em" viewBox="0 0 400000 548" preserveAspectRatio="xMinYMin slice"><path d="M0 6l6-6h17c12.688 0 19.313.3 20 1 4 4 7.313 8.3 10 13
+ 35.313 51.3 80.813 93.8 136.5 127.5 55.688 33.7 117.188 55.8 184.5 66.5.688
+ 0 2 .3 4 1 18.688 2.7 76 4.3 172 5h399450v120H429l-6-1c-124.688-8-235-61.7
+-331-161C60.687 138.7 32.312 99.3 7 54L0 41V6z"/></svg></span><span class="brace-center" style="height:0.548em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="0.548em" viewBox="0 0 400000 548" preserveAspectRatio="xMidYMin slice"><path d="M199572 214
+c100.7 8.3 195.3 44 280 108 55.3 42 101.7 93 139 153l9 14c2.7-4 5.7-8.7 9-14
+ 53.3-86.7 123.7-153 211-199 66.7-36 137.3-56.3 212-62h199568v120H200432c-178.3
+ 11.7-311.7 78.3-403 201-6 8-9.7 12-11 12-.7.7-6.7 1-18 1s-17.3-.3-18-1c-1.3 0
+-5-4-11-12-44.7-59.3-101.3-106.3-170-141s-145.3-54.3-229-60H0V214z"/></svg></span><span class="brace-right" style="height:0.548em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="0.548em" viewBox="0 0 400000 548" preserveAspectRatio="xMaxYMin slice"><path d="M399994 0l6 6v35l-6 11c-56 104-135.3 181.3-238 232-57.3
+ 28.7-117 45-179 50H-300V214h399897c43.3-7 81-15 113-26 100.7-33 179.7-91 237
+-174 2.7-5 6-9 10-13 .7-1 7.3-1 20-1h17z"/></svg></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mbin mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mbin mtight">−</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mbin mtight">−</span><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">...</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8563em;"><span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.5347em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.3988em;vertical-align:-1.5347em;"></span><span class="mord munder"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-1.4653em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord cjk_fallback mtight">小数部分，即小数点右边的部分</span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord munder"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span class="svg-align" style="top:-2.1437em;"><span class="pstrut" style="height:3em;"></span><span class="stretchy" style="height:0.548em;min-width:1.6em;"><span class="brace-left" style="height:0.548em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="0.548em" viewBox="0 0 400000 548" preserveAspectRatio="xMinYMin slice"><path d="M0 6l6-6h17c12.688 0 19.313.3 20 1 4 4 7.313 8.3 10 13
+ 35.313 51.3 80.813 93.8 136.5 127.5 55.688 33.7 117.188 55.8 184.5 66.5.688
+ 0 2 .3 4 1 18.688 2.7 76 4.3 172 5h399450v120H429l-6-1c-124.688-8-235-61.7
+-331-161C60.687 138.7 32.312 99.3 7 54L0 41V6z"/></svg></span><span class="brace-center" style="height:0.548em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="0.548em" viewBox="0 0 400000 548" preserveAspectRatio="xMidYMin slice"><path d="M199572 214
+c100.7 8.3 195.3 44 280 108 55.3 42 101.7 93 139 153l9 14c2.7-4 5.7-8.7 9-14
+ 53.3-86.7 123.7-153 211-199 66.7-36 137.3-56.3 212-62h199568v120H200432c-178.3
+ 11.7-311.7 78.3-403 201-6 8-9.7 12-11 12-.7.7-6.7 1-18 1s-17.3-.3-18-1c-1.3 0
+-5-4-11-12-44.7-59.3-101.3-106.3-170-141s-145.3-54.3-229-60H0V214z"/></svg></span><span class="brace-right" style="height:0.548em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="0.548em" viewBox="0 0 400000 548" preserveAspectRatio="xMaxYMin slice"><path d="M399994 0l6 6v35l-6 11c-56 104-135.3 181.3-238 232-57.3
+ 28.7-117 45-179 50H-300V214h399897c43.3-7 81-15 113-26 100.7-33 179.7-91 237
+-174 2.7-5 6-9 10-13 .7-1 7.3-1 20-1h17z"/></svg></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">...</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2583em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mathnormal mtight">m</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8213em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mathnormal mtight">m</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8563em;"><span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.5347em;"><span></span></span></span></span></span></span></span></span></li>
+</ul>
+<p>计算机内<strong>采用二进制</strong>的<strong>原因</strong>：</p>
+<ol>
+<li>易于物理实现（只需要电子元器件能表示<strong>两种稳定的状态</strong>就行）</li>
+<li>运算规则简单（简化运算器等的设计）</li>
+<li>工作可靠性高（电流高低/有无状态分明，因此数字信号能增强信号的抗干扰能力）</li>
+<li>适合逻辑运算（0 -&gt; 假, False ; 1 -&gt; 真, True）</li>
+</ol>
+<p>进制转换、算数运算、逻辑运算自己看</p>
+<ul>
+<li>逻辑与（AND / <strong>∧ / ×</strong>）：全 1 才 1</li>
+<li>逻辑或（OR / <strong>∨ / +</strong>）：有 1 就 1</li>
+</ul>
+<h3 id="数值型数据的表示和处理"><a class="headerlink" href="#数值型数据的表示和处理"></a>数值型数据的表示和处理</h3>
+<dl>
+<dt><strong>数值型数据</strong></dt>
+<dd>
+<p>数学中的数，有正负和大小之分。</p>
+<p>分为两种：<strong>定点数</strong>和<strong>浮点数</strong>。</p>
+</dd>
+</dl>
+<hr>
+<h4 id="定点数表示"><a class="headerlink" href="#定点数表示"></a>定点数表示</h4>
+<p><strong>定点数</strong>是约定小数点在某个固定位置上的数。</p>
+<ul>
+<li>约定小数点在数值的最右边 → <strong>定点整数</strong></li>
+<li>约定小数点在数值的最左边 → <strong>定点小数</strong></li>
+</ul>
+<p>计算机中的整数分为两类：</p>
+<ul>
+<li><strong>无符号整数</strong>：一定是正整数</li>
+<li><strong>有符号整数</strong>：既可以是正整数，又可以是负整数</li>
+</ul>
+<hr>
+<h5 id="1-无符号整数"><a class="headerlink" href="#1-无符号整数"></a>1. 无符号整数</h5>
+<p>无符号整数常用于表示存储单元的地址这类正整数，可以是 8 位、16 位、32 位、64 位或更多位。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">位数</th>
+<th style="text-align:left">取值范围</th>
+<th style="text-align:left">公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">8 位</td>
+<td style="text-align:left">0 ~ 255</td>
+<td style="text-align:left">(0 \sim 2^8-1)</td>
+</tr>
+<tr>
+<td style="text-align:center">16 位</td>
+<td style="text-align:left">0 ~ 65 535</td>
+<td style="text-align:left">(0 \sim 2^{16}-1)</td>
+</tr>
+<tr>
+<td style="text-align:center">32 位</td>
+<td style="text-align:left">0 ~ 4 294 967 295</td>
+<td style="text-align:left">(0 \sim 2^{32}-1)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h5 id="2-有符号整数"><a class="headerlink" href="#2-有符号整数"></a>2. 有符号整数</h5>
+<p>有符号整数必须使用一个二进制位作为<strong>符号位</strong>，一般最高位（最左边的一位）为符号位：</p>
+<ul>
+<li>符号位是 <code>0</code> 表示“+”（正）</li>
+<li>符号位是 <code>1</code> 表示“-”（负）</li>
+<li>其余各位用来表示数值的大小</li>
+</ul>
+<p>有符号整数通常有 <strong>原码、反码和补码</strong> 3 种表示形式。<br>
+任何<strong>正数</strong>的原码、反码和补码表示形式完全相同；<strong>负数</strong>则各自有不同的表示形式。下面假设字长为 <strong>8 位</strong>。</p>
+<h6 id="（1）原码"><a class="headerlink" href="#（1）原码"></a>（1）原码</h6>
+<p>整数 (X) 的原码：符号位 0 表示正，1 表示负，其余各位为 (X) 绝对值的二进制表示。<br>
+用 ([X]_\text{原}) 代表 (X) 的原码：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">真值</th>
+<th style="text-align:center">8位原码</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">+1</td>
+<td style="text-align:center"><code>0 0000001</code></td>
+</tr>
+<tr>
+<td style="text-align:center">+127</td>
+<td style="text-align:center"><code>0 1111111</code></td>
+</tr>
+<tr>
+<td style="text-align:center">-1</td>
+<td style="text-align:center"><code>1 0000001</code></td>
+</tr>
+<tr>
+<td style="text-align:center">-127</td>
+<td style="text-align:center"><code>1 1111111</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>8 位原码表示的最大值：<strong>127</strong>，最小值：<strong>-127</strong>，范围：<strong>-127 ~ 127</strong></li>
+<li>0 有 +0 和 -0 两种表示：
+<ul>
+<li>([+0]_\text{原} = 00000000)</li>
+<li>([-0]_\text{原} = 10000000)</li>
+</ul>
+</li>
+<li><strong>0 的原码不唯一，因此计算机内不能采用原码来对数进行表示。</strong></li>
+</ul>
+<h6 id="（2）反码"><a class="headerlink" href="#（2）反码"></a>（2）反码</h6>
+<ul>
+<li>当整数 (X) 是正整数时，其反码与原码相同；</li>
+<li>当整数 (X) 是负整数时，在原码基础上，除最高位的符号位为 1 不变，其余各位<strong>按位取反</strong>（“0”变“1”，“1”变“0”），即得到其反码。</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">真值</th>
+<th style="text-align:center">8位反码</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">+1</td>
+<td style="text-align:center"><code>0 0000001</code></td>
+</tr>
+<tr>
+<td style="text-align:center">+127</td>
+<td style="text-align:center"><code>0 1111111</code></td>
+</tr>
+<tr>
+<td style="text-align:center">-1</td>
+<td style="text-align:center"><code>1 1111110</code></td>
+</tr>
+<tr>
+<td style="text-align:center">-127</td>
+<td style="text-align:center"><code>1 0000000</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>8 位反码表示范围同样为 <strong>-127 ~ 127</strong></li>
+<li>0 的反码：
+<ul>
+<li>([+0]_\text{反} = 00000000)</li>
+<li>([-0]_\text{反} = 11111111)</li>
+</ul>
+</li>
+<li><strong>0 的反码也不唯一。因此计算机内也不能采用反码来对数进行表示，一般反码用作求补码的中间码。</strong></li>
+</ul>
+<h6 id="（3）补码"><a class="headerlink" href="#（3）补码"></a>（3）补码</h6>
+<ul>
+<li>当整数 (X) 是正整数时，其补码与原码相同；</li>
+<li>当整数 (X) 是负整数时，(X) 的补码等于其<strong>反码加 1</strong>：
+[
+[X]<em>\text{补} = [X]</em>\text{反} + 1
+]</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">真值</th>
+<th style="text-align:center">8位补码</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">+1</td>
+<td style="text-align:center"><code>0 0000001</code></td>
+</tr>
+<tr>
+<td style="text-align:center">+127</td>
+<td style="text-align:center"><code>0 1111111</code></td>
+</tr>
+<tr>
+<td style="text-align:center">-1</td>
+<td style="text-align:center"><code>1 1111111</code></td>
+</tr>
+<tr>
+<td style="text-align:center">-127</td>
+<td style="text-align:center"><code>1 0000001</code></td>
+</tr>
+<tr>
+<td style="text-align:center">+0</td>
+<td style="text-align:center"><code>00000000</code></td>
+</tr>
+<tr>
+<td style="text-align:center">-0</td>
+<td style="text-align:center"><code>00000000</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>0 的补码是唯一的</strong>（都是 <code>00000000</code>）。</li>
+<li>因此补码表示中，用多出来的一个编码 <code>10000000</code>（-0 的原码）来扩展补码所能表示的数值范围：
+<ul>
+<li>最高位“1”既看作符号位，又看作数值位，其值为 <strong>-128</strong>。</li>
+</ul>
+</li>
+<li>8 位补码表示范围：<strong>-128 ~ 127</strong>，比原码和反码多出一个数（-128）。</li>
+</ul>
+<hr>
+<h6 id="补码加减法示例"><a class="headerlink" href="#补码加减法示例"></a>补码加减法示例</h6>
+<p><strong>例：(2 + (-1))</strong></p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"> 2 的补码    0 0 0 0 0 0 1 0</span><br><span class="line">-1 的补码  + 1 1 1 1 1 1 1 1</span><br><span class="line">-----------------------------</span><br><span class="line">          1 0 0 0 0 0 0 0 1</span><br></pre></td></tr></table></figure>
+<p>进位1被舍去，于是结果为补码表示的(00000001)，是正数，即十进制的(1)</p>
+<p><strong>例：(1 + (-2))</strong></p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"> 1 的补码    0 0 0 0 0 0 0 1</span><br><span class="line">-2 的补码  + 1 1 1 1 1 1 1 0</span><br><span class="line">-----------------------------</span><br><span class="line">            1 1 1 1 1 1 1 1</span><br></pre></td></tr></table></figure>
+<p>结果补码为 <code>11111111</code>，符号位为 1，即负数；负数补码等于其反码加 1，求得 <code>11111111</code> 的原码是 <code>10000001</code>，转换为十进制是 <strong>-1</strong>。</p>
+<p><strong>结论（书上原话）</strong>：</p>
+<p>引入补码之后，<strong>所有的减法运算都可以用加法来实现</strong>，并且<u>两数的补码之“和”等于两数“和”的补码</u>。因此，在计算机中，加减法基本上都采用<strong>补码</strong>进行运算。</p>
+<hr>
+<h5 id="3-各种整数表示法的比较"><a class="headerlink" href="#3-各种整数表示法的比较"></a>3. 各种整数表示法的比较</h5>
+<p>假设用 8 位二进制编码表示无符号整数和有符号整数，则 8 位二进制编码所能表示的 256 个数在各种整数表示法中对应的十进制数如表 2-4 所示：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">8 位二进制编码</th>
+<th style="text-align:center">无符号整数</th>
+<th style="text-align:center">原码</th>
+<th style="text-align:center">补码</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><code>0000 0000</code></td>
+<td style="text-align:center">0</td>
+<td style="text-align:center">0</td>
+<td style="text-align:center">0</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>0000 0001</code></td>
+<td style="text-align:center">1</td>
+<td style="text-align:center">1</td>
+<td style="text-align:center">1</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>0000 0010</code></td>
+<td style="text-align:center">2</td>
+<td style="text-align:center">2</td>
+<td style="text-align:center">2</td>
+</tr>
+<tr>
+<td style="text-align:center">…</td>
+<td style="text-align:center">…</td>
+<td style="text-align:center">…</td>
+<td style="text-align:center">…</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>0111 1110</code></td>
+<td style="text-align:center">126</td>
+<td style="text-align:center">126</td>
+<td style="text-align:center">126</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>0111 1111</code></td>
+<td style="text-align:center">127</td>
+<td style="text-align:center">127</td>
+<td style="text-align:center">127</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>1000 0000</code></td>
+<td style="text-align:center">128</td>
+<td style="text-align:center">-0</td>
+<td style="text-align:center"><strong>-128</strong></td>
+</tr>
+<tr>
+<td style="text-align:center"><code>1000 0001</code></td>
+<td style="text-align:center">129</td>
+<td style="text-align:center">-1</td>
+<td style="text-align:center">-127</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>1000 0010</code></td>
+<td style="text-align:center">130</td>
+<td style="text-align:center">-2</td>
+<td style="text-align:center">-126</td>
+</tr>
+<tr>
+<td style="text-align:center">…</td>
+<td style="text-align:center">…</td>
+<td style="text-align:center">…</td>
+<td style="text-align:center">…</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>1111 1110</code></td>
+<td style="text-align:center">254</td>
+<td style="text-align:center">-126</td>
+<td style="text-align:center">-2</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>1111 1111</code></td>
+<td style="text-align:center">255</td>
+<td style="text-align:center">-127</td>
+<td style="text-align:center">-1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>范围速记（8 位）：</strong></p>
+<ul>
+<li>无符号整数：0 ~ 255</li>
+<li>原码：-127 ~ 127（+0、-0 两个零）</li>
+<li>反码：-127 ~ 127（+0、-0 两个零）</li>
+<li>补码：-128 ~ 127（0 唯一）</li>
+</ul>
+<hr>
+<h5 id="4-定点小数"><a class="headerlink" href="#4-定点小数"></a>4. 定点小数</h5>
+<p>数值除了整数还有小数。在计算机中<strong>不采用某个二进制位来表示小数点，而是约定小数点的位置</strong>。<br>
+<strong>定点小数</strong>约定小数点位置在<strong>符号位和数值部分之间</strong>，如图 2-1 所示。</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">| 符号位 |        数值部分        |</span><br><span class="line">        ↑</span><br><span class="line">   约定小数点位置（在符号位和数值部分之间）</span><br></pre></td></tr></table></figure>
+<ul>
+<li>定点小数是<strong>纯小数</strong>，即所有定点小数的绝对值均小于 1。</li>
+</ul>
+<hr>
+<h4 id="浮点数表示"><a class="headerlink" href="#浮点数表示"></a>浮点数表示</h4>
+<p>字长一定的情况下，定点数表示的数值范围在实际问题中是不够用的，尤其是在科学计算中。<br>
+特大或特小的数通常采用<strong>浮点数</strong>表示。</p>
+<p><strong>浮点数</strong>是指小数点位置不固定的数，它既有整数部分，又有小数部分。</p>
+<h5 id="1-浮点数的组成"><a class="headerlink" href="#1-浮点数的组成"></a>1. 浮点数的组成</h5>
+<p>计算机中的浮点数通常分为两部分：</p>
+<ul>
+<li><strong>阶码</strong>（也称为指数）：用二进制<strong>定点整数</strong>表示；<strong>阶码的长度决定数的范围</strong></li>
+<li><strong>尾数</strong>：用二进制<strong>定点小数</strong>表示；<strong>尾数的长度决定数的精度</strong></li>
+</ul>
+<p>因此，<strong>浮点数 = 阶码 + 尾数</strong>，形式为：</p>
+<p class="katex-block "><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>N</mi><mo>=</mo><mi>M</mi><mo>⋅</mo><msup><mi>R</mi><mi>E</mi></msup></mrow><annotation encoding="application/x-tex">N = M \cdot R^E
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">N</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8913em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8913em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05764em;">E</span></span></span></span></span></span></span></span></span></span></span></span></p>
+<p>其中：</p>
+<ul>
+<li>(M)：尾数</li>
+<li>(E)：阶码</li>
+<li>(R)：基数（通常默认为 2）</li>
+</ul>
+<hr>
+<h5 id="2-16-位浮点数分配示例"><a class="headerlink" href="#2-16-位浮点数分配示例"></a>2. 16 位浮点数分配示例</h5>
+<p>若某计算机字长为 16 位，规定：</p>
+<ul>
+<li>前 6 位表示阶码（包括阶符，即阶码的符号）</li>
+<li>后 10 位表示尾数（包括数符，即整个数的符号）</li>
+</ul>
+<p>则 16 位分配如下：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">部分</th>
+<th style="text-align:center">阶符</th>
+<th style="text-align:center">阶码</th>
+<th style="text-align:center">数符</th>
+<th style="text-align:center">尾数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">位数</td>
+<td style="text-align:center">第 1 位</td>
+<td style="text-align:center">第 2～6 位</td>
+<td style="text-align:center">第 7 位</td>
+<td style="text-align:center">第 8～16 位</td>
+</tr>
+</tbody>
+</table>
+<p><strong>书上例子：</strong> 有 16 位浮点数（以补码表示）如下：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">0 | 00101 | 1 | 110101000</span><br></pre></td></tr></table></figure>
+<ul>
+<li><strong>阶码符号位为 0</strong>：正数，正数补码与原码相同 → 阶码为 (+00101_2 = +5)</li>
+<li><strong>尾数符号位为 1</strong>：负数，需将尾数补码还原为原码：
+<ul>
+<li>补码 <code>1 110101000</code> 取反加 1 → 原码 <code>1 001011000</code></li>
+<li>尾数数值部分为定点小数 <code>-0.001011000</code></li>
+</ul>
+</li>
+<li>计算：</li>
+</ul>
+<p class="katex-block "><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><mo>−</mo><mn>0.001011000</mn><msub><mo stretchy="false">)</mo><mn>2</mn></msub><mo>×</mo><msup><mn>2</mn><mrow><mo>+</mo><mo stretchy="false">(</mo><mn>00101</mn><msub><mo stretchy="false">)</mo><mn>2</mn></msub></mrow></msup><mo>=</mo><mo stretchy="false">(</mo><mo>−</mo><mn>101.1</mn><msub><mo stretchy="false">)</mo><mn>2</mn></msub><mo>=</mo><mo stretchy="false">(</mo><mo>−</mo><mn>5.5</mn><msub><mo stretchy="false">)</mo><mn>10</mn></msub></mrow><annotation encoding="application/x-tex">(-0.001011000)_2 \times 2^{+(00101)_2}
+= (-101.1)_2
+= (-5.5)_{10}
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">0.001011000</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.938em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.938em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">+</span><span class="mopen mtight">(</span><span class="mord mtight">00101</span><span class="mclose mtight"><span class="mclose mtight">)</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3173em;"><span style="top:-2.357em;margin-left:0em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.143em;"><span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">101.1</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">5.5</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">10</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></p>
+<blockquote>
+<p>补充说明：书上中间化简那一步印刷较绕，按二进制移位理解最好：</p>
+<p>((-0.001011)_2 \times 2^5) 相当于小数点右移 5 位 → ((-101.1)_2)，即 (-(4+1+0.5)=-5.5)。</p>
+</blockquote>
+<hr>
+<h4 id="易混点-考试速记"><a class="headerlink" href="#易混点-考试速记"></a>易混点 / 考试速记</h4>
+<ol>
+<li><strong>定点数两种</strong>：定点整数（小数点在右）、定点小数（小数点在符号位和数值之间，纯小数，绝对值 &lt; 1）。</li>
+<li><strong>原码/反码/补码</strong>：
+<ul>
+<li>正数三者相同；</li>
+<li>负数：原码只改符号位；反码除符号位外按位取反；补码 = 反码 + 1。</li>
+</ul>
+</li>
+<li><strong>0 的表示</strong>：
+<ul>
+<li>原码、反码不唯一（+0、-0）；</li>
+<li>补码唯一。</li>
+</ul>
+</li>
+<li><strong>8 位范围</strong>：
+<ul>
+<li>无符号：0 ~ 255</li>
+<li>原码/反码：-127 ~ 127</li>
+<li>补码：-128 ~ 127（<code>10000000</code> = -128）</li>
+</ul>
+</li>
+<li><strong>计算机用补码原因</strong>：
+<ul>
+<li>0 唯一；</li>
+<li>减法可转加法，加减法统一用补码实现。</li>
+</ul>
+</li>
+<li><strong>浮点数公式</strong>：</li>
+</ol>
+<p class="katex-block "><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>N</mi><mo>=</mo><mi>M</mi><mo>⋅</mo><msup><mi>R</mi><mi>E</mi></msup></mrow><annotation encoding="application/x-tex">N = M \cdot R^E
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">N</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8913em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.00773em;">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8913em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05764em;">E</span></span></span></span></span></span></span></span></span></span></span></span></p>
+<ul>
+<li>阶码管<strong>范围</strong>，尾数管<strong>精度</strong>；</li>
+<li>基数通常为 2。</li>
+</ul>
+<h3 id="文字的表示和处理"><a class="headerlink" href="#文字的表示和处理"></a>文字的表示和处理</h3>
+<p>文字 = <strong>西文字符</strong>（英文字母、数字、其他符号）和<strong>汉字</strong>。</p>
+<p>计算机中的数据都是以二进制的形式存储和处理的，因此对文字也需要按特定的规则进行二进制编码，即用不同的二进制编码来代表不同的文字。</p>
+<h4 id="西文字符编码"><a class="headerlink" href="#西文字符编码"></a>西文字符编码</h4>
+<p>对西文字符进行编码比较常用的是 <strong>ASCII</strong>（American Standard Code for Information Interchange，美国信息交换标准代码）。</p>
+<ul>
+<li>ASCII 采用 <strong>7 位二进制编码</strong>，可以表示 (2^7) 即 <strong>128 个字符</strong>。</li>
+<li>编码的排列次序为 (d_6d_5d_4d_3d_2d_1d_0)，(d_6) 为高位，(d_0) 为低位。</li>
+<li>虽然 ASCII 采用 7 位二进制编码，但由于<strong>字节</strong>是计算机中常用的存储与操作单位，在计算机内实际是用 <strong>1 个字节（8 个二进制位）</strong> 来存放 1 个 ASCII，每个字节的<strong>最高位通常保持为“0”</strong>。</li>
+</ul>
+<h5 id="字符分类（表-2-5-结论）"><a class="headerlink" href="#字符分类（表-2-5-结论）"></a>字符分类（表 2-5 结论）</h5>
+<ul>
+<li><strong>控制字符（33 个）</strong>：
+<ul>
+<li>编码为 <code>0000000 ~ 0011111</code>（十进制 0~31）</li>
+<li>以及 <code>1111111</code>（十进制 127）</li>
+<li>用途：可用于数据通信时的传输控制、打印或显示时的格式控制。</li>
+</ul>
+</li>
+<li><strong>可打印字符（95 个）</strong>：其余 95 个字符。
+<ul>
+<li>在 95 个可打印字符中，<code>0~9</code>、<code>A~Z</code>、<code>a~z</code> 都是按照顺序排列的。</li>
+<li><mark><strong>小写字母的 ASCII 值比对应大写字母的 ASCII 值大 32</strong></mark> s，这便于大、小写字母之间的编码转换。</li>
+</ul>
+</li>
+</ul>
+<h5 id="ASCII-高频考点速查（补充整理）"><a class="headerlink" href="#ASCII-高频考点速查（补充整理）"></a>ASCII 高频考点速查（补充整理）</h5>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">字符</th>
+<th style="text-align:center">十进制</th>
+<th style="text-align:center">十六进制</th>
+<th style="text-align:center">二进制（7位）</th>
+<th style="text-align:left">记忆点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><code>NUL</code></td>
+<td style="text-align:center">0</td>
+<td style="text-align:center">00H</td>
+<td style="text-align:center">0000000</td>
+<td style="text-align:left">控制字符起点</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>SP</code>（空格）</td>
+<td style="text-align:center">32</td>
+<td style="text-align:center">20H</td>
+<td style="text-align:center">0100000</td>
+<td style="text-align:left">可打印字符起点</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>0</code></td>
+<td style="text-align:center">48</td>
+<td style="text-align:center">30H</td>
+<td style="text-align:center">0110000</td>
+<td style="text-align:left">数字字符起点</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>9</code></td>
+<td style="text-align:center">57</td>
+<td style="text-align:center">39H</td>
+<td style="text-align:center">0111001</td>
+<td style="text-align:left">数字字符终点</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>A</code></td>
+<td style="text-align:center">65</td>
+<td style="text-align:center">41H</td>
+<td style="text-align:center">1000001</td>
+<td style="text-align:left">大写字母起点</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>Z</code></td>
+<td style="text-align:center">90</td>
+<td style="text-align:center">5AH</td>
+<td style="text-align:center">1011010</td>
+<td style="text-align:left">大写字母终点</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>a</code></td>
+<td style="text-align:center">97</td>
+<td style="text-align:center">61H</td>
+<td style="text-align:center">1100001</td>
+<td style="text-align:left">小写字母起点；<code>a = A + 32</code></td>
+</tr>
+<tr>
+<td style="text-align:center"><code>z</code></td>
+<td style="text-align:center">122</td>
+<td style="text-align:center">7AH</td>
+<td style="text-align:center">1111010</td>
+<td style="text-align:left">小写字母终点</td>
+</tr>
+<tr>
+<td style="text-align:center"><code>DEL</code></td>
+<td style="text-align:center">127</td>
+<td style="text-align:center">7FH</td>
+<td style="text-align:center">1111111</td>
+<td style="text-align:left">控制字符终点</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>tip: 这里最好记住 <mark>0、A、a</mark> 的十进制</p>
+<p>a就记个97，A由a推，0是48（<u>a离100差3，0离50差2</u>，就这么记）</p>
+</blockquote>
+<p><strong>其他西文编码：</strong></p>
+<ul>
+<li><strong>EBCDIC</strong>（Extended Binary Coded Decimal Interchange Code，扩展的二十进制交换码）是西文字符的另一种编码，采用 <strong>8 个二进制位</strong>表示，共有 <strong>256 个编码</strong>，可表示 256 个字符。（补充：常见于 IBM 大型机，日常 PC 很少用。）</li>
+</ul>
+<hr>
+<h4 id="汉字编码"><a class="headerlink" href="#汉字编码"></a>汉字编码</h4>
+<p>与西文字符相比，汉字数量多，字形复杂，这就给汉字在计算机内的存储、传输、交换、输入和输出等带来了一系列的问题。为了能直接使用键盘输入汉字，必须为汉字设计相应的编码，以适应计算机处理汉字的需要。</p>
+<blockquote>
+<p>下面这些考到具体数值是真没招，自由发挥吧</p>
+</blockquote>
+<h5 id="1-GB-2312—80-汉字编码"><a class="headerlink" href="#1-GB-2312—80-汉字编码"></a>1. <mark>GB 2312—80</mark> 汉字编码</h5>
+<p>为了适应计算机处理汉字的需要，1980 年国家标准总局颁布了《信息交换用汉字编码字符集——基本集》（<strong>GB 2312—80</strong>），它是汉字交换码的国家标准，因此又称“<strong>国标码</strong>”（也称交换码）。</p>
+<ul>
+<li>该字符集收录了 <strong>6763 个常用汉字</strong>：
+<ul>
+<li><strong>一级汉字 3755 个</strong>，按汉语拼音字母顺序排列；</li>
+<li><strong>二级汉字 3008 个</strong>，按偏旁部首顺序排列；</li>
+<li>还收录了英、日、俄文字母及其他符号 <strong>682 个</strong>（图形符号）。</li>
+</ul>
+</li>
+<li><strong>区位表</strong>：GB 2312—80 给出了一个二维代码表，共有 <strong>94 行、94 列</strong>（编号从 1 到 94）：
+<ul>
+<li>行号称为<mark><strong>区号</strong></mark>，列号称为<mark><strong>位号</strong></mark>；</li>
+<li>一个汉字或符号可用它在代码表中所处的区号和位号来表示，即汉字的“ <mark><strong>区位码</strong></mark> ”。</li>
+<li>例：“国”字处在代码表中的第 <strong>25 行</strong>和第 <strong>90 列</strong>，因此它的区位码是 <strong>2590</strong>。</li>
+</ul>
+</li>
+<li><strong>区分布置（图 2-2 补充）：</strong>
+<ul>
+<li>1~9 区：图形符号</li>
+<li>16~55 区：一级汉字</li>
+<li>56~87 区：二级汉字</li>
+</ul>
+</li>
+</ul>
+<h6 id="国标码换算"><a class="headerlink" href="#国标码换算"></a><mark>国标码</mark>换算</h6>
+<p>为了避免区位码的区号、位号与 ASCII 表中的通信用控制字符（00H~1FH）冲突，把汉字或符号在代码表中的区号、位号==<strong>各增加 32</strong>==，这样得到的编码称为汉字的“<strong>国标码</strong>”。</p>
+<ul>
+<li>汉字的国标码是双 7 位二进制编码，每个字节的编码取值范围是 <strong>33~126</strong>。</li>
+<li>例：“国”字的国标码：
+<ul>
+<li>区号：(25 + 32 = 57)</li>
+<li>位号：(90 + 32 = 122)</li>
+<li>十进制：57 122</li>
+<li>双 7 位二进制：<code>0111001 1111010</code></li>
+<li>十六进制：<strong>39 7AH</strong></li>
+</ul>
+</li>
+</ul>
+<h6 id="机内码换算"><a class="headerlink" href="#机内码换算"></a><mark>机内码</mark>换算</h6>
+<p><strong>一个汉字的国标码占用两个字节</strong>，每个字节的最高位为“0”，而西文字符的 ASCII 是用一个字节的 7 位进行编码的，最高位也为“0”，这就给计算机内部处理带来了问题。</p>
+<p>为了区分汉字编码和西文字符 ASCII，人们采用的方法是：<strong>把汉字国标码两个字节的最高位由“0”变为“1”</strong>，即两个字节的编码各增加 128，由此每个字节的编码取值范围变为 <strong>161~254</strong>，这种高位为 1 的双字节编码即该汉字的“<strong>机内码</strong>”。</p>
+<ul>
+<li>例：“国”字的机内码：
+<ul>
+<li>十进制：(185\ 250)（(185=25+32+128)，(250=90+32+128)）</li>
+<li>二进制表示形式：<code>10111001 11111010B</code></li>
+<li>十六进制表示形式：<strong>B9 FAH</strong></li>
+</ul>
+</li>
+</ul>
+<p><strong>补充换算公式（考试直接用）：</strong></p>
+<p class="katex-block "><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>国标码</mtext><mo>=</mo><mtext>区位码（区、位各转十六进制）</mtext><mo>+</mo><mn>2020</mn><mtext>H</mtext></mrow><annotation encoding="application/x-tex">\text{国标码} = \text{区位码（区、位各转十六进制）} + 2020\text{H}
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord cjk_fallback">国标码</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord cjk_fallback">区位码（区、位各转十六进制）</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">2020</span><span class="mord text"><span class="mord">H</span></span></span></span></span></span></p>
+<p class="katex-block "><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>机内码</mtext><mo>=</mo><mtext>国标码</mtext><mo>+</mo><mn>8080</mn><mtext>H</mtext><mo>=</mo><mtext>区位码（转十六进制）</mtext><mo>+</mo><mtext>A0A0H</mtext></mrow><annotation encoding="application/x-tex">\text{机内码} = \text{国标码} + 8080\text{H} = \text{区位码（转十六进制）} + \text{A0A0H}
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord cjk_fallback">机内码</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord cjk_fallback">国标码</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">8080</span><span class="mord text"><span class="mord">H</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord cjk_fallback">区位码（转十六进制）</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">A0A0H</span></span></span></span></span></span></p>
+<p>区位码、国标码、机内码位置关系见图 2-3：</p>
+<ul>
+<li>区位码表：从第 1 区第 1 位开始；</li>
+<li>国标码表：相当于整体向右下偏移（每字节 +32）；</li>
+<li>机内码表：再继续偏移（每字节最高位置 1，即 +128）。</li>
+</ul>
+<hr>
+<h5 id="2-GBK-汉字内码扩展规范"><a class="headerlink" href="#2-GBK-汉字内码扩展规范"></a>2. GBK 汉字内码扩展规范</h5>
+<p>GB 2312—80 只有 6763 个汉字，大大少于汉字总量。随着时间的推移及语言的不断延伸、推广，有些原来很少用的汉字变成了常用字，如果仅有 GB 2312—80，这些汉字的表示、存储、输入、处理都会非常不方便。</p>
+<p>为了解决这些问题，以及配合 Unicode 的实施，全国信息技术标准化技术委员会于 <strong>1995 年 12 月 1 日</strong>颁布了《汉字内码扩展规范》（<mark><strong>GBK</strong></mark>）：</p>
+<ul>
+<li>它与 GB 2312—80 <strong>完全兼容</strong>；</li>
+<li>除了 GB 2312—80 中的全部汉字和符号，还收录了包括繁体字在内的大量汉字和符号；</li>
+<li>GBK 字符集中的每一个字符都采用 <mark><strong>双字节</strong></mark> 表示：
+<ul>
+<li>第一个字节最高位为 1；</li>
+<li>第二个字节最高位不一定为 1；</li>
+<li>共计 <strong>23 940 个码位</strong>。</li>
+</ul>
+</li>
+<li>GBK 共收入 <strong>21 886 个汉字和图形符号</strong>，其中有 <strong>21 003 个汉字</strong>和 <strong>883 个图形符号</strong>，未使用的区域作为用户自定义区。</li>
+<li>应用：微软公司自 Windows 95 简体中文版开始，各种版本的中文操作系统均采用 GBK，提供了多种支持 GBK 汉字的输入法，并配置了宋体、黑体等多种字体的 GBK 字库。</li>
+</ul>
+<hr>
+<h5 id="3-UCS-Unicode-汉字编码"><a class="headerlink" href="#3-UCS-Unicode-汉字编码"></a>3. UCS/Unicode 汉字编码</h5>
+<p>随着经济全球化的发展，人们需要使用计算机同时处理、存储和传输多种语言文字，因而必须为计算机建立一个多文种处理环境。</p>
+<p>要想在不同计算机系统之间建立一个统一的多文种处理环境，根本的办法是对多文种字符集进行统一编码。为此，国际标准化组织（International Organization for Standardization，<strong>ISO</strong>）制定了一套……（补充：即 ISO/IEC 10646 通用多八位编码字符集 / <strong>Unicode</strong> 统一码）</p>
+<p><strong>补充要点：</strong></p>
+<ul>
+<li><strong>Unicode（统一码/万国码）</strong>：目标是给世界上所有字符分配唯一编码，解决多语言混排和乱码问题。</li>
+<li>常用实现：UTF-8、UTF-16、UTF-32；其中 UTF-8 兼容 ASCII，互联网和现代系统最常用。</li>
+<li>与 GBK 区别：GBK 主要解决中文扩展且兼容 GB2312；Unicode 是国际统一字符集，覆盖全球文字。</li>
+</ul>
+<h4 id="一表流"><a class="headerlink" href="#一表流"></a>一表流</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">编码/名称</th>
+<th style="text-align:left">性质/用途</th>
+<th style="text-align:center">占字节</th>
+<th style="text-align:left">有效位数 / 取值范围</th>
+<th style="text-align:center">最高位(MSB)</th>
+<th style="text-align:left">关键特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>ASCII</strong></td>
+<td style="text-align:left">西文字符标准交换码</td>
+<td style="text-align:center"><strong>1 字节</strong>（实际存）</td>
+<td style="text-align:left">7 位，十进制 0~127（<code>00H~7FH</code>）</td>
+<td style="text-align:center">通常为 <strong>0</strong></td>
+<td style="text-align:left">共 128 字符；0~31、127 控制字符，其余 95 可打印</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>EBCDIC</strong></td>
+<td style="text-align:left">另一种西文编码</td>
+<td style="text-align:center"><strong>1 字节</strong>（8 位）</td>
+<td style="text-align:left">8 位，256 个编码</td>
+<td style="text-align:center">不定</td>
+<td style="text-align:left">书里顺带提到，IBM 大型机常用，PC 少用</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>区位码</strong></td>
+<td style="text-align:left">GB2312 表内坐标</td>
+<td style="text-align:center">区、位各 1 段（各 1~94）</td>
+<td style="text-align:left">十进制区号+位号，如 <code>2590</code></td>
+<td style="text-align:center">无统一位含义</td>
+<td style="text-align:left">94×94 二维表坐标，不是存储码</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>国标码</strong></td>
+<td style="text-align:left">汉字交换码（GB2312）</td>
+<td style="text-align:center"><strong>2 字节</strong></td>
+<td style="text-align:left">每字节 33~126（<code>21H~7EH</code>）</td>
+<td style="text-align:center">每字节均为 <strong>0</strong></td>
+<td style="text-align:left">= 区位号各 +32（+<code>20H</code>）；双 7 位编码</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>机内码</strong></td>
+<td style="text-align:left">计算机内部存汉字（GB2312）</td>
+<td style="text-align:center"><strong>2 字节</strong></td>
+<td style="text-align:left">每字节 161~254（<code>A1H~FEH</code>）</td>
+<td style="text-align:center">每字节均为 <strong>1</strong></td>
+<td style="text-align:left">= 国标码各字节 +128（+<code>80H</code>）；区分 ASCII</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>GBK</strong></td>
+<td style="text-align:left">汉字扩展内码</td>
+<td style="text-align:center"><strong>2 字节</strong></td>
+<td style="text-align:left">共 23940 码位；21 886 字符</td>
+<td style="text-align:center">第1字节为 <strong>1</strong>，第2字节不一定</td>
+<td style="text-align:left">兼容 GB2312；收繁体等，Windows 中文常用</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Unicode (字符集)</strong></td>
+<td style="text-align:left">国际统一多文种字符集</td>
+<td style="text-align:center">看具体实现</td>
+<td style="text-align:left">统一码点（U+XXXX）</td>
+<td style="text-align:center">看 UTF 实现</td>
+<td style="text-align:left">目标全球字符唯一编号</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>UTF-8</strong></td>
+<td style="text-align:left">Unicode 常用变长编码</td>
+<td style="text-align:center"><strong>1~4 字节</strong></td>
+<td style="text-align:left">英文 ASCII 占 1 字节；常用汉字通常 <strong>3 字节</strong></td>
+<td style="text-align:center">视长度定</td>
+<td style="text-align:left">兼容 ASCII，互联网主流</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>UTF-16</strong></td>
+<td style="text-align:left">Unicode 编码实现</td>
+<td style="text-align:center"><strong>2 或 4 字节</strong></td>
+<td style="text-align:left">基本平面（含常用汉字）2 字节；扩展 4 字节</td>
+<td style="text-align:center">视代理对</td>
+<td style="text-align:left">Windows 内部、Java 等常见</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>UTF-32</strong></td>
+<td style="text-align:left">Unicode 定长编码</td>
+<td style="text-align:center"><strong>4 字节</strong></td>
+<td style="text-align:left">每个码点固定 4 字节</td>
+<td style="text-align:center">—</td>
+<td style="text-align:left">简单但占空间</td>
+</tr>
+</tbody>
+</table>
+<h3 id="音频的表示和处理"><a class="headerlink" href="#音频的表示和处理"></a>音频的表示和处理</h3>
+<p>音频数字化</p>
+<div class="mermaid">flowchart LR
+    A[采样]
+    B[量化]
+    C[编码]
+    I(声音/模拟音频)
+    O(数字音频)
+    A --&gt; B
+    B --&gt; C
+    I --&gt; A
+    C --&gt; O</div>
+<ol>
+<li>采样
+<ul>
+<li>常用采样率：11.025kHz（语音效果）、22.05kHz（音乐效果）、44.1kHz（高保真效果）</li>
+<li>得到离散值</li>
+</ul>
+</li>
+<li>量化
+<ul>
+<li>把离散数据转化为二进制数，会损失精度</li>
+<li><strong>量化精度</strong>即采样数据使用的二进制位数</li>
+<li>精度越高，量化级分的越细，对声音信号的反应越灵敏，存储的数据量也越大</li>
+</ul>
+</li>
+<li>编码
+<ul>
+<li>常用：ADPCM（自适应差分脉冲编码调制），信噪比高，数据压缩倍率达到2~5时也不明显失真</li>
+<li>数字音频信号的主要参数：
+<ol>
+<li>采样频率</li>
+<li>量化位数</li>
+<li>声道数</li>
+<li>使用的编码方式</li>
+<li>数码率（比特率、码率）
+<ul>
+<li>单位：bit/s（位/秒）、Byte/s（字节/秒）</li>
+<li>计算 <mark><strong>公式</strong></mark>：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>码率</mtext><mo stretchy="false">(</mo><mi>b</mi><mi>i</mi><mi>t</mi><mi mathvariant="normal">/</mi><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mtext>采样频率</mtext><mo stretchy="false">(</mo><mi>H</mi><mi>z</mi><mo stretchy="false">)</mo><mo>×</mo><mtext>量化位数</mtext><mo>×</mo><mtext>声道数</mtext></mrow><annotation encoding="application/x-tex">码率(bit/s) = 采样频率(Hz) × 量化位数 × 声道数</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord cjk_fallback">码率</span><span class="mopen">(</span><span class="mord mathnormal">bi</span><span class="mord mathnormal">t</span><span class="mord">/</span><span class="mord mathnormal">s</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord cjk_fallback">采样频率</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.04398em;">Hz</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord cjk_fallback">量化位数</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord cjk_fallback">声道数</span></span></span></span></li>
+</ul>
+</li>
+</ol>
+</li>
+<li>声音文件未压缩时所需存储容量计算
+<ul>
+<li><mark><strong>公式</strong></mark>：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>存储容量</mtext><mo stretchy="false">(</mo><mi>B</mi><mi>y</mi><mi>t</mi><mi>e</mi><mo stretchy="false">)</mo><mo>=</mo><mtext>码率</mtext><mo stretchy="false">(</mo><mi>b</mi><mi>i</mi><mi>t</mi><mi mathvariant="normal">/</mi><mi>s</mi><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mn>8</mn><mo>×</mo><mtext>时间</mtext><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">存储容量(Byte)= 码率(bit/s) / 8 × 时间(s)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord cjk_fallback">存储容量</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mord mathnormal">t</span><span class="mord mathnormal">e</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord cjk_fallback">码率</span><span class="mopen">(</span><span class="mord mathnormal">bi</span><span class="mord mathnormal">t</span><span class="mord">/</span><span class="mord mathnormal">s</span><span class="mclose">)</span><span class="mord">/8</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord cjk_fallback">时间</span><span class="mopen">(</span><span class="mord mathnormal">s</span><span class="mclose">)</span></span></span></span></li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<p><strong>声音合成技术</strong>：</p>
+<ol>
+<li>乐器数字接口（MIDI）</li>
+<li>语音合成</li>
+</ol>
+<p><strong>常用的音频文件格式</strong>：</p>
+<ol>
+<li>WAV格式</li>
+<li>MP3格式</li>
+<li>MIDI格式</li>
+<li>MOD格式（一种自带波形表的MIDI）</li>
+<li>RMI格式（微软的MIDI格式）</li>
+</ol>
+<h3 id="图形图像的表示和处理"><a class="headerlink" href="#图形图像的表示和处理"></a>图形图像的表示和处理</h3>
+<p>也是<strong>采样+量化</strong></p>
+<p><strong>像素</strong>是所有位图的基本构成元素</p>
+<p><strong>图像的表示</strong>：</p>
+<ol>
+<li>图像分辨率</li>
+<li>色彩空间（颜色模型）
+<ul>
+<li>常见：RGB（红绿蓝）、CMYK（青、品红、黄、黑）、YUV（亮度、色差）</li>
+<li>可互相转换</li>
+</ul>
+</li>
+<li>图像颜色深度和最大颜色（灰度）数
+<ul>
+<li>图像颜色深度：所有颜色分量的位数之和</li>
+</ul>
+</li>
+<li>图像的数据量
+<ul>
+<li><mark><strong>公式</strong></mark>：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>图像数据量</mtext><mo>=</mo><mtext>图像宽度</mtext><mo>×</mo><mtext>图像高度</mtext><mo>×</mo><mtext>图像颜色深度</mtext><mi mathvariant="normal">/</mi><mn>8</mn></mrow><annotation encoding="application/x-tex">图像数据量 = 图像宽度 × 图像高度 × 图像颜色深度 / 8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord cjk_fallback">图像数据量</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord cjk_fallback">图像宽度</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord cjk_fallback">图像高度</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord cjk_fallback">图像颜色深度</span><span class="mord">/8</span></span></span></span></li>
+</ul>
+</li>
+</ol>
+<p><strong>矢量图形</strong>（跳过）</p>
+<p><strong>常用图形图像文件格式</strong>：</p>
+<ol>
+<li>位图
+<ol>
+<li>BMP（Bitmap, 位图）</li>
+<li>GIF（Graphic Interchange Format, 图形交换格式）</li>
+<li>JPEG</li>
+<li>TIFF（Tag Image File Format，标记图像文件格式）</li>
+</ol>
+</li>
+<li>矢量
+<ol>
+<li>WMF（Windows里的）</li>
+<li>SVG（可缩放矢量图形）
+<ul>
+<li>通过XML（可扩展标记语言）描述</li>
+<li>有动态性和交互性</li>
+</ul>
+</li>
+<li>EPS（封装式PostScript）</li>
+<li>CDR（CorelDRAW的默认格式）</li>
+</ol>
+</li>
+</ol>
+<hr>
 <h2 id="第三章-个人计算环境"><a class="headerlink" href="#第三章-个人计算环境"></a>第三章 个人计算环境</h2>
 <blockquote>
 <p>此章非常重要，因为你不看书上说法就别想做对题</p>
@@ -1727,6 +2591,7 @@
 </ol>
 <h5 id="流水线技术"><a class="headerlink" href="#流水线技术"></a>流水线技术</h5>
 <p>提高CPU速度的关键技术之一</p>
+<hr>
 <h2 id="第四章-分布式计算环境"><a class="headerlink" href="#第四章-分布式计算环境"></a>第四章 分布式计算环境</h2>
 <dl>
 <dt>Internet</dt>
@@ -1997,7 +2862,7 @@
 </li>
 <li>电子邮件（E-mail）
 <ul>
-<li>邮箱地址唯一</li>
+<li>每个电子邮箱的邮箱地址唯一</li>
 <li>形式：<mark><strong>邮箱名@邮箱所在的主机域名</strong></mark></li>
 <li>邮件服务器：
 <ol>
@@ -2019,6 +2884,7 @@
 <li>远程登录
 <ul>
 <li>Telnet是Internet的远程登录协议</li>
+<li>用于远程桌面连接</li>
 </ul>
 </li>
 </ol>
@@ -2042,7 +2908,7 @@
 <li>在一维条码的基础上扩展出来</li>
 </ul>
 </li>
-<li><strong>RFID</strong>技术
+<li><strong>RFID</strong>（射频识别）技术
 <ul>
 <li>用于静止或移动物体的无接触自动识别</li>
 <li>RFID系统：简单的无线通信系统
@@ -2077,7 +2943,7 @@
 <ol>
 <li>数据量巨大（Volume）
 <ul>
-<li>1个人的基因测序数据就能达到TB级</li>
+<li>例：1个人的基因测序数据就能达到TB级</li>
 </ul>
 </li>
 <li>数据处理速度快（Velocity）
@@ -2121,20 +2987,65 @@
 </blockquote>
 <h3 id="云计算"><a class="headerlink" href="#云计算"></a>云计算</h3>
 <blockquote>
-<p>这个也自己看吧，没啥能考的，比较泛。要考就是考一道服务模式了</p>
+<p>这个随便看看吧，没啥能考的，比较泛。要考就是考一道服务模式了</p>
 </blockquote>
+<dl>
+<dt>“云”：</dt>
+<dd>互联网、网络</dd>
+<dt>云计算（广为接受的定义）：</dt>
+<dd>是一种按使用量付费的模式，它随时随地提供便捷的、可<strong>通过网络</strong>按需访问的可配置<strong>计算资源共享池</strong>（资源包括网络、服务器、存储、应用软件、服务），这些资源可以快速调配，极度缩减管理资源的工作量，以及与服务提供商的交互。</dd>
+</dl>
 <p>3种服务模式：</p>
 <ol>
-<li>IaaS（基础设施即服务, Infrastructure as a Service）</li>
-<li>PaaS（平台即服务, Platform as a Service）</li>
-<li>SaaS（软件即服务, Software as a Service）</li>
-</ol>
-<p>关键技术：</p>
+<li>IaaS（基础设施即服务, Infrastructure as a Service）
+<ul>
+<li>将<strong>计算、存储和网络</strong>整合成一个虚拟资源池，为客户提供虚拟服务器等服务</li>
+<li>把<strong>硬件开发</strong>环境作为计量服务提供给客户</li>
+</ul>
+</li>
+<li>PaaS（平台即服务, Platform as a Service）
+<ul>
+<li>为客户提供<strong>通用应用（开发平台</strong>）服务，包括<u>操作系统、数据库、应用开发平台</u>等</li>
+<li>分两种：
 <ol>
-<li>虚拟化</li>
-<li>分布式存储</li>
-<li>分布式计算</li>
+<li>半平台PaaS
+<ul>
+<li>只安装操作系统</li>
+</ul>
+</li>
+<li>全平台PaaS
+<ul>
+<li>安装了应用软件依赖的全部平台软件（仍然是有限的，不可能所有软件都覆盖）</li>
+</ul>
+</li>
 </ol>
+</li>
+</ul>
+</li>
+<li>SaaS（软件即服务, Software as a Service）
+<ul>
+<li>提供个性化应用服务，云端公司将应用软件统一部署在其服务器上，并提供运维服务</li>
+<li>例：ERP（Enterprise Resource Planning, 企业资源规划）系统、CRM（Customer Relationship Management, 客户关系管理系统）、BI（Business Intelligence, 商业智能）系统等</li>
+</ul>
+</li>
+</ol>
+<p>云计算关键技术：</p>
+<ol>
+<li>虚拟化
+<ul>
+<li>指：将一台计算机虚拟为多台逻辑计算机</li>
+<li>服务器虚拟化：将服务器物理资源抽象成逻辑资源</li>
+</ul>
+</li>
+<li>分布式存储</li>
+<li>分布式计算
+<ul>
+<li>Map阶段：拆子任务</li>
+<li>Reduce阶段：汇总</li>
+</ul>
+</li>
+</ol>
+<hr>
 <h2 id="第五章"><a class="headerlink" href="#第五章"></a>第五章</h2>
 <h3 id="算法"><a class="headerlink" href="#算法"></a>算法</h3>
 <h4 id="特性（5个）"><a class="headerlink" href="#特性（5个）"></a>特性（5个）</h4>
@@ -2300,6 +3211,7 @@
 <li>数据压缩和编发算法</li>
 <li>随机数生成算法（分为真随机数和伪随机数，典型算法有PRD算法和洗牌算法）</li>
 </ul>
+<hr>
 <h2 id="第六章-网络空间安全"><a class="headerlink" href="#第六章-网络空间安全"></a>第六章 网络空间安全</h2>
 <blockquote>
 <p>滚木章节，有点常识就能做题
@@ -2351,10 +3263,96 @@
 <p>病毒是破坏计算机，木马是控制计算机</p>
 </blockquote>
 <h4 id="僵尸网络和后门"><a class="headerlink" href="#僵尸网络和后门"></a>僵尸网络和后门</h4>
+<hr>
 <h2 id="第七章-人工智能基础"><a class="headerlink" href="#第七章-人工智能基础"></a>第七章 人工智能基础</h2>
 <blockquote>
 <p>😋 😅本来以为有什么有意思的东西呢</p>
+<p>后面讲人工智能这一块，简直是天书来的，不知道何意味哈</p>
+<p>能从书里看出什么东西来还能梳理出逻辑联系和包含关系的，大抵either天才eitherAI</p>
+<p>无需多言，直接看图吧</p>
 </blockquote>
+<div class="mermaid">flowchart LR
+    AI["人工智能 AI"]
+    subgraph S1["第7章 基础与三大学派"]
+        CONCEPT["概念 历史 应用全景"]
+        SYM["符号主义&lt;br/&gt;逻辑/规则/专家系统"]
+        CON["连接主义&lt;br/&gt;神经网络/表示学习"]
+        BEH["行为主义&lt;br/&gt;感知-动作/试错交互"]
+    end
+    subgraph S2["第8章 经典符号AI：搜索与博弈"]
+        SPACE["状态空间表示"]
+        BLIND["盲目搜索&lt;br/&gt;DFS/BFS/迭代加深"]
+        HEUR["启发式搜索&lt;br/&gt;评价函数/A/A*"]
+        ANDOR["问题规约与或图"]
+        GAME["博弈&lt;br/&gt;极大极小/α-β剪枝/MCTS"]
+    end
+    subgraph S3["第9章 机器学习 ML"]
+        ML["机器学习&lt;br/&gt;从数据学规律"]
+        DIST["距离与相似度度量"]
+        SUP["监督学习：分类"]
+        UNSUP["无监督学习：聚类与关联"]
+        CLASS["决策树 / KNN / 贝叶斯 / SVM / 关联规则分类"]
+        CLUSTER["K均值 / DBSCAN / 网格聚类"]
+        ASSOC["关联规则挖掘&lt;br/&gt;啤酒与尿布"]
+    end
+    subgraph S4["第9.5 深度学习 DL：连接主义核心"]
+        DL["深度学习&lt;br/&gt;多层神经网络"]
+        CNN["CNN 图像"]
+        RNN["RNN 序列"]
+        AE["自编码网络"]
+        GAN["GAN 生成"]
+    end
+    subgraph S5["行为主义落地：强化学习 RL"]
+        RL["强化学习&lt;br/&gt;智能体+环境+奖励"]
+        DRL["深度强化学习 DRL"]
+    end
+    subgraph S6["交叉融合应用"]
+        ALPHAGO["AlphaGo&lt;br/&gt;CNN+RL+MCTS"]
+        AUTO["自动驾驶/机器人&lt;br/&gt;感知+决策控制"]
+        AIGC["AIGC/智能检索/NLP"]
+    end
+    AI --&gt; CONCEPT
+    AI --&gt; SYM
+    AI --&gt; CON
+    AI --&gt; BEH
+    SYM --&gt; SPACE
+    SPACE --&gt; BLIND
+    SPACE --&gt; HEUR
+    SPACE --&gt; ANDOR
+    HEUR --&gt; GAME
+    GAME --&gt; ALPHAGO
+    CON --&gt; ML
+    ML --&gt; DIST
+    DIST --&gt; SUP
+    DIST --&gt; UNSUP
+    SUP --&gt; CLASS
+    UNSUP --&gt; CLUSTER
+    UNSUP --&gt; ASSOC
+    ML --&gt; DL
+    CON --&gt; DL
+    DL --&gt; CNN
+    DL --&gt; RNN
+    DL --&gt; AE
+    DL --&gt; GAN
+    BEH --&gt; RL
+    RL --&gt; DRL
+    DL --&gt; DRL
+    DRL --&gt; ALPHAGO
+    DRL --&gt; AUTO
+    DL --&gt; AIGC
+    CLASS --&gt; AUTO
+    GAME --&gt; AUTO
+    ASSOC -.-&gt;|普通关联挖掘无标签&lt;br/&gt;用于分类时扩展为关联规则分类| CLASS
+    classDef sym fill:#e3f2fd,stroke:#1565c0,color:#0d47a1;
+    classDef con fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20;
+    classDef beh fill:#fff3e0,stroke:#ef6c00,color:#e65100;
+    classDef core fill:#f3e5f5,stroke:#6a1b9a,color:#4a148c;
+    classDef warn fill:#ffebee,stroke:#c62828,color:#b71c1c;
+    class SYM,SPACE,BLIND,HEUR,ANDOR,GAME,ASSOC sym;
+    class CON,ML,DIST,SUP,UNSUP,CLASS,CLUSTER,DL,CNN,RNN,AE,GAN con;
+    class BEH,RL,DRL beh;
+    class AI,CONCEPT,AUTO,ALPHAGO,AIGC core;
+    class ASSOC warn;</div>
 <dl>
 <dt>人工智能</dt>
 <dd>让机器的行为看起来像人所表现出的智能行为一样</dd>
@@ -2436,6 +3434,7 @@
 <dt>AIGC</dt>
 <dd>人工智能生成内容。包括：文本生成、图像生成、语音合成和转换、视频生成和编辑</dd>
 </dl>
+<hr>
 <h2 id="第八章-搜索与博弈"><a class="headerlink" href="#第八章-搜索与博弈"></a>第八章 搜索与博弈</h2>
 <dl>
 <dt>状态空间图</dt>
@@ -2581,6 +3580,7 @@
 </dl>
 <h5 id="蒙特卡洛树搜索"><a class="headerlink" href="#蒙特卡洛树搜索"></a>蒙特卡洛树搜索</h5>
 <p>挖坑，有时间再看</p>
+<hr>
 <h2 id="第九章-机器学习"><a class="headerlink" href="#第九章-机器学习"></a>第九章 机器学习</h2>
 <p>（书上给出）学习的<strong>定义</strong>：</p>
 <ul>
@@ -2867,15 +3867,20 @@ tip：不能处理带有缺失值的数据集</p>
 <h4 id="K近邻算法-K-Nearest-Neighbor-KNN"><a class="headerlink" href="#K近邻算法-K-Nearest-Neighbor-KNN"></a>K近邻算法(K-Nearest Neighbor, KNN)</h4>
 <dl>
 <dt>概述</dt>
-<dd>属于<strong>监督学习</strong>分类算法，因其为每个训练样本都分配了类别标签；但没有学习/训练过程，而是基于实例直接预测</dd>
+<dd>
+<p>属于<strong>监督学习</strong>分类算法，因其为每个训练样本都分配了类别标签；但没有学习/训练过程，而是基于实例直接预测</p>
+</dd>
 <dt>思路</dt>
-<dd>以待分类的新样本为中心，分析距其最近的<strong>K</strong>个训练样本的类别，将<em>出现次数最多</em>的类别作为新样本的预测类型。</dd>
-<dt>优点</dt>
-<dd>对于新样本，只需扫描附近训练样本类别，依据<em>少数服从多数</em>，就可完成分类</dd>
-<dt>缺点</dt>
-<dd>计算复杂度高，需要计算新与所有旧样本间距离或相似度</dd>
+<dd>
+<p>以待分类的新样本为中心，分析距其最近的<strong>K</strong>个训练样本的类别，</p>
+<p>将<strong>出现次数最多</strong>的类别作为新样本的预测类型。</p>
+</dd>
+<dt>(K)值</dt>
+<dd>
+<p>邻居格式</p>
+</dd>
 </dl>
-<p>描述：</p>
+<p><strong>描述</strong>：</p>
 <ol>
 <li>计算新样本与所有旧样本间的距离或相似度</li>
 <li>升序排序</li>
@@ -2886,6 +3891,32 @@ tip：不能处理带有缺失值的数据集</p>
 <blockquote>
 <p>这个具体建议看书上例子，一遍就懂</p>
 </blockquote>
+<p><strong>K近邻算法 优缺点</strong>：
+优点</p>
+<ol>
+<li>对于新样本，只需扫描附近训练样本类别，依据<em>少数服从多数</em>，就可完成分类（书上）</li>
+<li>简单直观，易于实现</li>
+<li>天然支持多分类</li>
+<li>决策边界灵活（可拟合任意形状，正负样本清晰分离时效果好）</li>
+<li>适合休息有时间与基准测试</li>
+</ol>
+<p>缺点：</p>
+<ol>
+<li>计算复杂度高，需要计算新与所有旧样本间距离或相似度（书上）</li>
+<li>内存开销大（必须存储全部训练数据集，无法像决策树那样只保留规则）</li>
+<li>对特征尺度敏感</li>
+<li>高维性能下降（高维点之间距离趋于相似，“邻居”概念失效）</li>
+<li>对(K)值和噪声敏感</li>
+<li>样本不平衡时易误判</li>
+<li>可解释性较差</li>
+</ol>
+<p><strong>注意</strong>：</p>
+<ol>
+<li>需要提前选择核心超参数(K)</li>
+<li>距离度量常用欧氏距离（但高维或特征重要差异大时可能失效，需考虑度量学习）</li>
+<li>适用场景：中小规模、特征维度不高、方便定义“相似度”</li>
+<li>不适用场景：实时、高维、海量数据</li>
+</ol>
 <h3 id="聚类算法"><a class="headerlink" href="#聚类算法"></a>聚类算法</h3>
 <dl>
 <dt>注意：</dt>
@@ -2920,9 +3951,394 @@ tip：不能处理带有缺失值的数据集</p>
 <li>基于网格的聚类方法</li>
 </ol>
 <blockquote>
-<p>后两个不说了来不及了</p>
+<p>⬆️后两个不说了来不及了</p>
 </blockquote>
 <h4 id="K均值聚类（K-means）算法"><a class="headerlink" href="#K均值聚类（K-means）算法"></a>K均值聚类（K-means）算法</h4>
+<blockquote>
+<p>个人觉得书上写得奇乱无比，到底想不想让人学会😡</p>
+<p>只能大肥鱼出手了😊</p>
+</blockquote>
+<dl>
+<dt>用一句人话说，就是</dt>
+<dd>先选 K 个初始<strong>聚类中心</strong>，样本按距离<strong>就近归类</strong>；再重新计算<strong>每类的平均值</strong>作为新中心，<strong>反复迭代</strong>直到稳定。</dd>
+</dl>
+<ul>
+<li><strong>前提</strong>：需要<strong>预先指定聚类个数 (K)</strong></li>
+<li><strong>目标</strong>：类内相似度高（距离小），类间相似度低（距离大）</li>
+<li><strong>相似度度量</strong>：通常用距离函数，距离越小越相似
+<ul>
+<li>教材例9-6用绝对值距离：(d = |x - m|)</li>
+<li>常用还有欧氏距离等</li>
+</ul>
+</li>
+</ul>
+<p><strong>算法步骤</strong>：</p>
+<p>输入：聚类个数 (K)，样本集 (D={d_1,d_2,\dots,d_n})</p>
+<p>输出：(K) 个聚类</p>
+<ol>
+<li><strong>初始化</strong>：随机选取 (K) 个样本作为初始聚类中心</li>
+<li><strong>Repeat</strong>：
+<ol>
+<li>计算每个样本到 (K) 个聚类中心的距离</li>
+<li>将样本分配到<strong>距离最近</strong>的聚类中心所属的类</li>
+<li>计算每个类内样本的均值，作为新的聚类中心</li>
+</ol>
+</li>
+<li><strong>Until 满足终止条件</strong></li>
+</ol>
+<p><strong>终止条件</strong>（任一即可）：</p>
+<ul>
+<li>没有样本被重新分配</li>
+<li>聚类中心不再发生变化</li>
+<li>样本与聚类中心之间的距离小于设定阈值</li>
+</ul>
+<p><strong>教材例9-6 速览</strong>：</p>
+<p>数据：<code>&#123;1, 2, 30, 15, 10, 18, 3, 9, 8, 25&#125;</code>，(K=3)</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">迭代</th>
+<th style="text-align:left">聚类结果</th>
+<th style="text-align:left">更新后的中心</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">初始</td>
+<td style="text-align:left">(m_1=8,\ m_2=9,\ m_3=25)</td>
+<td style="text-align:left">—</td>
+</tr>
+<tr>
+<td style="text-align:left">第1次</td>
+<td style="text-align:left">(K_1={1,2,3,8})，(K_2={9,10,15})，(K_3={18,25,30})</td>
+<td style="text-align:left">(m_1=3.5,\ m_2\approx11.3,\ m_3\approx24.3)</td>
+</tr>
+<tr>
+<td style="text-align:left">第2次</td>
+<td style="text-align:left">(K_1={1,2,3})，(K_2={8,9,10,15})，(K_3={18,25,30})</td>
+<td style="text-align:left">(m_1=2,\ m_2=10.5,\ m_3=24.3)</td>
+</tr>
+<tr>
+<td style="text-align:left">第3次</td>
+<td style="text-align:left">结果与第2次相同，中心不变，算法结束</td>
+<td style="text-align:left">—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>文本聚类例子</strong>（例9-7）：</p>
+<ul>
+<li>新闻标题先<strong>分词</strong>，表示成<strong>文本特征/向量</strong></li>
+<li>计算文本与各聚类中心的相似度</li>
+<li>归入相似度最大的类</li>
+<li>重新计算类中心（文本相似度的平均值），不断迭代</li>
+<li>最终把体育、新能源、高铁等新闻自动归到一起</li>
+</ul>
+<p><strong>K均值算法 优缺点</strong>：</p>
+<p>优点：</p>
+<ul>
+<li>算法简单、易于理解和实现</li>
+<li>内存使用率低</li>
+<li>时间复杂度与数据集大小呈线性关系，适合大规模数据挖掘</li>
+</ul>
+<p>缺点 / 注意点：</p>
+<ul>
+<li>需要预先指定 (K)</li>
+<li>对初始聚类中心敏感，选不好可能收敛慢或陷入局部最优</li>
+<li>对噪声/离群点较敏感</li>
+<li>只适合发现球状/近似凸形的簇（按距离均值划分）</li>
+<li>和分类算法区别：K-means <strong>无标签</strong>；SVM、决策树、贝叶斯等<strong>有标签</strong></li>
+</ul>
+<h3 id="深度学习"><a class="headerlink" href="#深度学习"></a>深度学习</h3>
+<dl>
+<dt>深度学习</dt>
+<dd>
+<p>是机器学习的重要分支。核心是<strong>通过分层网络获取分层次的特征信息</strong>，突破传统人工设计特征的局限。</p>
+<p>本章重要算法：<strong>卷积神经网络、循环神经网络、自编码网络、生成式对抗网络</strong>。</p>
+</dd>
+</dl>
+<blockquote>
+<p>下面这些看看大肥鱼总结的概念得了，我不觉得能考到这么细</p>
+</blockquote>
+<h4 id="1-卷积神经网络（Convolutional-Neural-Network-CNN）"><a class="headerlink" href="#1-卷积神经网络（Convolutional-Neural-Network-CNN）"></a>1. 卷积神经网络（Convolutional Neural Network, CNN）</h4>
+<ol>
+<li>
+<p>定位与核心思想</p>
+<ul>
+<li>深度学习的代表性算法之一，计算机视觉领域的基石。</li>
+<li>利用像素的位置信息，采用<strong>局部连接代替全连接、权值共享、降采样减少权重参数</strong>，使数据量庞大的图像识别问题不断降维。</li>
+<li>典型结构：<strong>卷积层、池化层、全连接层</strong>。
+<ul>
+<li>卷积层与池化层结合组成卷积组，逐层提取特征；</li>
+<li>最终通过全连接层完成类别输出。</li>
+</ul>
+</li>
+<li>代表开端：Yann LeCun 1998 提出 <strong>LeNet-5</strong>，第一个通过卷积神经网络在 MNIST 数据集实现手写数字识别的模型（2个卷积层、2个池化层、2个全连接层）。</li>
+</ul>
+</li>
+<li>
+<p>四项关键技术</p>
+</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">技术</th>
+<th style="text-align:left">要点</th>
+<th style="text-align:left">说人话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>（1）卷积</strong></td>
+<td style="text-align:left"><strong>卷积核</strong>（Kernel/Filter）是卷积层核心组件，有高和宽两个空间维度，实现<strong>神经网络权值参数共享和图像局部特征提取</strong>等重要操作；在原始图像上平移卷积核（逐位置计算）捕捉边缘像素值差异；窗口从左上方开始按从左往右、从上往下滑动，子数组与卷积核按元素相乘并求和</td>
+<td style="text-align:left">提局部特征 + 参数共享</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>（2）池化</strong></td>
+<td style="text-align:left">降采样操作，主要目标是<strong>去除特征图中不重要的样本</strong>，减小特征图尺寸、参数量和计算量，防止过拟合；常用<u>最大池化和平均值池化</u>；如步长为2、大小2×2，最大值池化取4个像素最大值保留，平均值池化取平均</td>
+<td style="text-align:left">降采样、防止过拟合</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>（3）激活函数</strong></td>
+<td style="text-align:left">卷积处理是线性的，但实际图像像素之间关系<strong>不一定是线性可分的</strong>；引入非线性激活函数刻画更复杂模型；常用 Sigmoid、Tanh、ReLU</td>
+<td style="text-align:left">非线性处理</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>（4）扁平化操作</strong></td>
+<td style="text-align:left">全连接层只能处理一维数据；多维特征图<strong>经扁平化转成一维数组</strong>，起“<strong>分类器</strong>”作用，通过<strong>全连接层加权求和</strong>得到预测值</td>
+<td style="text-align:left">Flatten 多维转一维</td>
+</tr>
+</tbody>
+</table>
+<h5 id="经典-CNN-演进"><a class="headerlink" href="#经典-CNN-演进"></a>经典 CNN 演进</h5>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">网络</th>
+<th style="text-align:left">年份/赛事</th>
+<th style="text-align:left">要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>LeNet-5</strong></td>
+<td style="text-align:left">1998，早期经典</td>
+<td style="text-align:left">手写数字识别；局限：输入图像太小、数据量不足</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>AlexNet</strong></td>
+<td style="text-align:left">2012 ILSVRC 冠军，Krizhevsky</td>
+<td style="text-align:left">错误率降低约10%；特点：①<strong>新的激活函数ReLU</strong>，加快收敛；②加入<strong>Dropout层</strong>，防止过拟合；③使用归一化层及数据增强，增强<strong>泛化</strong>能力；含5卷积+5池化+3全连接。局限：卷积核大导致计算量较大；受硬件限制网络深度不够</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>VGG</strong></td>
+<td style="text-align:left">ILSVRC 2014 定位第一、分类第二</td>
+<td style="text-align:left">使用重复元素的网络，小卷积核小池化核；VGG16/VGG19，证明网络深度增加影响性能</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>GoogLeNet</strong></td>
+<td style="text-align:left">ILSVRC 2014 分类/检测冠军</td>
+<td style="text-align:left">22层，提出 Inception 块，通过堆叠形成网络（<strong>网中网结构</strong>），增加宽度和深度，性能大幅提升</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>ResNet</strong></td>
+<td style="text-align:left">ILSVRC 2015 分类/检测/定位冠军</td>
+<td style="text-align:left">152层，使用残差块，解决网络层次较深时无法训练/退化问题，网络越深错误率越低</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h4 id="2-循环神经网络（Recurrent-Neural-Network-RNN）"><a class="headerlink" href="#2-循环神经网络（Recurrent-Neural-Network-RNN）"></a>2. 循环神经网络（Recurrent Neural Network, RNN）</h4>
+<ol>
+<li>
+<p>为什么需要 RNN：</p>
+<ul>
+<li>CNN 输入输出是固定大小向量，适用于图像分类、目标检测等视觉场景；</li>
+<li>现实中大量信息是非固定长度或大小的时序信息（文本、语音），且 CNN 无法处理前后输入有关任务（如视频运动状态需前一帧和后一帧）。</li>
+<li>RNN 具有<strong>短期记忆能力</strong>，适用于视频、语音、文本等时序相关任务：中文分词、词性标注、命名实体识别、机器翻译、语音识别、推荐系统。</li>
+</ul>
+</li>
+<li>
+<p>基本结构</p>
+<ul>
+<li>一个输入层、一个隐藏层、一个输出层。</li>
+<li>学习当前时刻信息时会依赖先前序列信息：当前输出由当前时刻输入决定，还由上一时刻隐藏状态决定。</li>
+<li>神经元可以接收自身信息，形成环路。</li>
+</ul>
+</li>
+<li>
+<p>缺点：长距离依赖问题</p>
+<ul>
+<li>不能记忆太前或太后内容，训练中容易出现<strong>梯度爆炸或梯度消失</strong>。</li>
+</ul>
+</li>
+<li>
+<p>LSTM（长短期记忆网络）</p>
+<ul>
+<li>一种时间循环神经网络，专为解决长距离依赖问题设计。</li>
+<li>采用<strong>门控机制</strong>，并用<strong>细胞状态保存长期记忆</strong>。</li>
+<li>三个门：<strong>输入门、遗忘门、输出门</strong>。
+<ul>
+<li>遗忘门：决定哪些信息被遗忘；</li>
+<li>输入门：决定当前输入有多少信息进入当前状态；</li>
+<li>输出门：控制当前状态有多少信息用于预测。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>BRNN（双向循环神经网络）</p>
+</li>
+</ol>
+<ul>
+<li>两个方向相反的 RNN 上下叠加，输出由两个 RNN 的隐藏状态共同决定。</li>
+<li>既能利用过去信息，也能利用未来上下文信息。</li>
+</ul>
+<h4 id="3-自编码网络（Autoencoder-AE）"><a class="headerlink" href="#3-自编码网络（Autoencoder-AE）"></a>3. 自编码网络（Autoencoder, AE）</h4>
+<ol>
+<li>定义与本质
+<ul>
+<li>一种<strong>无监督或自监督算法</strong>，自动从无标签数据中学习特征；</li>
+<li>以<strong>重构输入信号</strong>为目标，给出比原始数据更好的特征描述；</li>
+<li>本质是一种<strong>数据压缩算法</strong>，具有表征学习功能；</li>
+<li>应用于数据降维、数据去噪、图像压缩、特征学习等。</li>
+</ul>
+</li>
+<li>基本结构
+<ul>
+<li><strong>编码器 (f(x))</strong>：原始数据 (x) → 特征空间；</li>
+<li><strong>解码器 (g(x))</strong>：抽象特征 → 重构数据 (x’)；</li>
+<li><strong>重建误差</strong>：优化目标是最小化重构误差，学习 (x) 的抽象特征。</li>
+</ul>
+</li>
+<li>常见变体</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">类型</th>
+<th style="text-align:left">要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>去噪自编码器</strong></td>
+<td style="text-align:left">对输入数据进行部分“摧毁”，再训练重构原始数据；类似加噪声训练，提高鲁棒性和泛化能力</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>稀疏自编码器</strong></td>
+<td style="text-align:left">在重构误差中加入正则化项，约束隐藏层神经元大部分输出0、少部分输出非0；减少参数、降低训练难度，克服局部极小值和过拟合</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>栈式自编码器</strong></td>
+<td style="text-align:left">多层训练好的自编码器堆叠；逐层单独训练相当于预初始化合理数值，更易训练、收敛快、准确度高</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>变分自编码器 VAE</strong></td>
+<td style="text-align:left">传统 AE 潜在空间不连续，随机采样解码会产生不切实际输出；VAE 编码器输出两个：计算均值、计算标准差（加“高斯噪声”使解码器对噪声稳健）；用相对熵（KL散度）损失使隐变量服从正态分布，潜在空间连续，可随机生成类似图像</td>
+</tr>
+</tbody>
+</table>
+<h4 id="4-生成式对抗网络（Generative-Adversarial-Network-GAN）"><a class="headerlink" href="#4-生成式对抗网络（Generative-Adversarial-Network-GAN）"></a>4. 生成式对抗网络（Generative Adversarial Network, GAN）</h4>
+<ol>
+<li>定位
+<ul>
+<li>伊恩·古德费洛（Ian Goodfellow）2014年提出，无监督学习网络；</li>
+<li>不依赖任何先验假设，学习高维复杂数据分布；</li>
+<li>应用于图像修复、风格迁移、机器翻译、音乐合成、对话生成。</li>
+</ul>
+</li>
+<li>两个网络与核心思想
+<ul>
+<li>包含两个独立神经网络：<strong>生成器（Generator, G）</strong>、<strong>判别器（Discriminator, D）</strong>。</li>
+<li>核心思想来自博弈论纳什均衡：判别器和生成器不断迭代、此消彼长，最终达到平衡态（猫抓老鼠）。</li>
+<li><strong>生成器 G</strong>：从随机分布采样随机噪声 (z)，生成近似数据 (G(z))，努力欺骗判别器。</li>
+<li><strong>判别器 D</strong>：接收 (G(z)) 与真实数据 (x)，判断真假，努力正确区分真假样本。</li>
+<li>训练中生成器生成越来越逼真，判别器辨别能力越来越强。</li>
+</ul>
+</li>
+<li>衍生模型
+<ul>
+<li><strong>InfoGAN</strong>：信息最大化生成对抗网络，解决可解释性问题；把输入随机变量分为可解释隐变量 (c) 和不可压缩噪声 (z)，通过分类器看能否得到 (c)。</li>
+<li>其他：AC-GAN、CycleGAN、DCGAN、CoGAN、BiGAN。</li>
+</ul>
+</li>
+</ol>
+<h4 id="5-深度学习的发展趋势"><a class="headerlink" href="#5-深度学习的发展趋势"></a>5. 深度学习的发展趋势</h4>
+<p>深度学习两大优势与瓶颈:</p>
+<ul>
+<li>优势：①随数据规模增大不断提升性能；②直接从数据中提取特征，有效避免人工提取特征。</li>
+<li>瓶颈：受限于需要大量高质量标签及模型复杂度高。</li>
+</ul>
+<p>（1）迁移学习（Transfer Learning）</p>
+<ul>
+<li>利用数据、任务或模型之间的相似性，把一个域（源域）已有的知识迁移到另一个域（目标域）学习新知识。</li>
+<li>源域和目标域不同但有关联；目标是减小源域和目标域分布差异，实现知识迁移。</li>
+<li>通常源域数据量充足，目标域数据量较小；通过知识迁移减少目标任务所需数据量，打破对大数据依赖。</li>
+</ul>
+<p>（2）增量学习（Incremental Learning）</p>
+<ul>
+<li>不断从新样本中学习新知识，并保存大部分已经学习的知识。</li>
+<li>类似人类学习模式，逐渐积累和更新。</li>
+<li>主要关注：<strong>灾难性遗忘</strong>和平衡新旧知识关系（学新知识时不忘记旧知识）。</li>
+<li><strong>与迁移学习最大区别</strong>：增量学习对已有知识处理——学习新知识同时尽可能保持旧知识，不管类别是否相关；迁移学习只借助旧知识学新知识，完成后只关注新知识性能，不再考虑旧知识性能。</li>
+</ul>
+<p>（3）联邦学习（Federated Learning）</p>
+<ul>
+<li>一种<strong>加密的分布式机器学习技术</strong>，由谷歌公司2016年提出（原用于安卓手机本地更新模型）。</li>
+<li>各方数据由于保密、无法共享，形成“数据孤岛”；联邦学习在保证数据安全及合法合规基础上实现共同建模，提升模型效果。</li>
+<li>算法不局限于神经网络，还包括随机森林等。</li>
+</ul>
+<p>（4）小样本学习（Few-Shot Learning）/少样本学习</p>
+<ul>
+<li>目标：从少量样本中学到解决问题的方法。</li>
+<li>相关：<strong>零样本学习</strong>——没有训练数据情况下，利用类别属性等信息训练模型识别新样本。</li>
+<li>方法分类：基于数据增强、基于模型改进、基于算法优化。</li>
+<li><strong>与迁移学习区别</strong>：迁移学习是在充足有标签数据上学习知识并迁移到数据匮乏任务；小样本学习只利用有限有标签数据。</li>
+<li>其他前沿：对比学习、图学习、架构搜索、模型压缩等。</li>
+<li>两大挑战：①如何利用大量无标签数据或少量有标签数据学习；②如何使复杂神经网络模型轻量化，提升稳健性和泛化性。</li>
+</ul>
+<h4 id="6-深度学习的应用"><a class="headerlink" href="#6-深度学习的应用"></a>6. 深度学习的应用</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">应用</th>
+<th style="text-align:left">书上原话要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>（1）行人检测</strong></td>
+<td style="text-align:left">利用计算机视觉判断图像或视频中是否存在行人并精确定位；结合跟踪、重识别；用于智能视频监控、自动驾驶、智能机器人</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>（2）语音识别</strong></td>
+<td style="text-align:left">开发更精确声学模型；代表：苹果Siri、小米小爱、百度小度</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>（3）自动机器翻译</strong></td>
+<td style="text-align:left">谷歌翻译、百度翻译、有道翻译；利用大型递归神经网络堆叠学习文字与目标语言关系</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>（4）自动驾驶汽车</strong></td>
+<td style="text-align:left">场景感知、路径规划、运动控制；百度 Apollo</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>（5）图像描述生成</strong></td>
+<td style="text-align:left">融合计算机视觉、自然语言处理和机器学习的综合应用；用一段文字描述图片，帮助失明的人感知现实世界</td>
+</tr>
+</tbody>
+</table>
+<h4 id="考试-复习速记"><a class="headerlink" href="#考试-复习速记"></a>考试/复习速记</h4>
+<ul>
+<li>CNN 四件套：卷积、池化、激活函数、扁平化</li>
+<li>CNN 演进：LeNet-5 → AlexNet → VGG → GoogLeNet → ResNet</li>
+<li>RNN 解决时序；缺点长距离依赖；LSTM 三门口诀：<strong>输入、遗忘、输出 + 细胞状态</strong>；BRNN 双向上下文</li>
+<li>AE：编码器 + 解码器 + 最小化重建误差；变体：去噪、稀疏、栈式、变分VAE</li>
+<li>GAN：生成器造假 + 判别器打假 + 纳什均衡；InfoGAN 提高可解释性</li>
+<li>趋势四件套：迁移（源域→目标域）、增量（不忘旧知识）、联邦（数据不出本地/防孤岛）、小样本（少量/零标签）</li>
+<li>应用：行人检测、语音识别、机器翻译、自动驾驶、图像描述生成</li>
+</ul>
 
 <script src="/js/mermaid.min.js"></script>
 <script>if (window.mermaid) { mermaid.initialize({ startOnLoad: true, securityLevel: "loose" }); }</script></div><div class="tags"><ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E7%AC%94%E8%AE%B0/" rel="tag">笔记</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E8%AE%A1%E7%AE%97%E6%80%9D%E7%BB%B4/" rel="tag">计算思维</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E8%AF%BE%E7%A8%8B/" rel="tag">课程</a></li></ul></div><div class="post-nav"><a class="next" href="/2026/08/02/null/">About Me :)</a></div></div></div></div><div class="pure-u-1-4 hidden_mid_and_down"><div id="sidebar"><div class="widget"><form class="search-form" action="//www.google.com/search" method="get" accept-charset="utf-8" target="_blank"><input type="text" name="q" maxlength="20" placeholder="Search"/><input type="hidden" name="sitesearch" value="https://hello-2021.github.io"/></form></div><div class="widget"><div class="author-info"><a class="info-avatar" href="/about/" title="About"><img class="nofancybox" src="/img/avatar.png"/></a><p>「 Per aspera ad astra 」</p><a class="info-icon" href="https://twitter.com/username" title="Twitter" target="_blank" style="margin-inline:5px"> <i class="fa fa-twitter-square" style="margin-inline:5px"></i></a><a class="info-icon" href="mailto:admin@domain.com" title="Email" target="_blank" style="margin-inline:5px"> <i class="fa fa-envelope-square" style="margin-inline:5px"></i></a><a class="info-icon" href="https://github.com/username" title="Github" target="_blank" style="margin-inline:5px"> <i class="fa fa-github-square" style="margin-inline:5px"></i></a><a class="info-icon" href="/atom.xml" title="RSS" target="_blank" style="margin-inline:5px"> <i class="fa fa-rss-square" style="margin-inline:5px"></i></a></div></div><div class="widget"><div class="widget-title"><i class="fa fa-folder-o"> Categories</i></div><ul class="category-list"><li class="category-list-item"><a class="category-list-link" href="/categories/%E7%AC%94%E8%AE%B0/">笔记</a></li></ul></div><div class="widget"><div class="widget-title"><i class="fa fa-star-o"> Tags</i></div><div class="tagcloud"><a href="/tags/%E5%BA%8F%E5%BF%86/" style="font-size: 15px;">序忆</a> <a href="/tags/%E6%8A%80%E6%9C%AF/" style="font-size: 15px;">技术</a> <a href="/tags/%E4%BF%A1%E6%81%AF%E5%A5%A5%E8%B5%9B-%E5%9B%BE%E8%AE%BA/" style="font-size: 15px;">信息奥赛,图论</a> <a href="/tags/%E4%BF%A1%E6%81%AF%E5%A5%A5%E8%B5%9B/" style="font-size: 15px;">信息奥赛</a> <a href="/tags/%E8%AF%BE%E7%A8%8B/" style="font-size: 15px;">课程</a> <a href="/tags/%E7%AC%94%E8%AE%B0/" style="font-size: 15px;">笔记</a> <a href="/tags/%E8%AE%A1%E7%AE%97%E6%80%9D%E7%BB%B4/" style="font-size: 15px;">计算思维</a></div></div><div class="widget"><div class="widget-title"><i class="fa fa-file-o"> Recent</i></div><ul class="post-list"><li class="post-list-item"><a class="post-list-link" href="/2026/11/30/index/">计算思维与人工智能基础笔记</a></li><li class="post-list-item"><a class="post-list-link" href="/2026/08/02/null/">About Me :)</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/08/23/tulunnotes_cunchuyubianli/">图论相关笔记_图的存储和遍历</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/08/22/tulunnotes_gainianyudingyi/">图论相关笔记_图相关的基础概念与定义</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/08/06/tu_muban/">图的表示和遍历 4道模板题</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/05/30/20240530e_m/">20240530e_m</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/05/18/hello_world_default/">Hello World</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/05/18/install_debian_system/">debian系统安装、环境配置及一些问题解决</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/05/18/hello_world_1/">你好世界</a></li></ul></div><div class="widget"><div class="widget-title"><i class="fa fa-external-link"> Links</i></div><ul></ul><a href="http://www.example1.com/" title="site-name1" target="_blank">site-name1</a><ul></ul><a href="http://www.example2.com/" title="site-name2" target="_blank">site-name2</a><ul></ul><a href="http://www.example3.com/" title="site-name3" target="_blank">site-name3</a></div></div></div><div class="pure-u-1 pure-u-md-3-4"><div id="footer">Copyright © 2026 <a href="/." rel="nofollow">MemSite.</a> Powered by<a rel="nofollow" target="_blank" href="https://hexo.io"> Hexo.</a><a rel="nofollow" target="_blank" href="https://github.com/tufu9441/maupassant-hexo"> Theme</a> by<a rel="nofollow" target="_blank" href="https://github.com/pagecho"> Cho.</a></div></div></div><a class="show" id="rocket" href="#top"></a><script type="text/javascript" src="/js/totop.js?v=1.0.0" async></script><script type="text/javascript" src="https://unpkg.com/@fancyapps/fancybox/dist/jquery.fancybox.min.js" async></script><script type="text/javascript" src="/js/fancybox.js?v=1.0.0" async></script><link rel="stylesheet" type="text/css" href="https://unpkg.com/@fancyapps/fancybox/dist/jquery.fancybox.min.css"><script type="text/javascript" src="/js/copycode.js?v=1.0.0" successtext="Copy Successed!"></script><link rel="stylesheet" type="text/css" href="/css/copycode.css?v=1.0.0"><script type="text/javascript" src="/js/codeblock-resizer.js?v=1.0.0"></script><script type="text/javascript" src="/js/smartresize.js?v=1.0.0"></script></div><script src="/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginRootPath":"live2dw/","pluginJsPath":"lib/","pluginModelPath":"assets/","tagMode":false,"debug":false,"model":{"display":{"position":"left","width":150,"height":300},"mobile":{"show":true},"jsonPath":"/live2dw/assets/hijiki.model.json"},"log":false});</script></body></html>
